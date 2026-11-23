@@ -3,6 +3,12 @@
 :root{--ink:#193b35;--green:#17664e;--paper:#f5f3eb;--line:#dce3da;--muted:#63736d}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui, sans-serif}button,input,select{font:inherit}button,select{cursor:pointer}button{border:1px solid var(--line);border-radius:12px;background:white;color:var(--ink);padding:11px 20px;font-weight:650}button:hover{border-color:var(--green);background:#eef5ed}button:disabled{cursor:default;opacity:.6}button.primary{background:var(--green);color:white;border-color:var(--green)}input,select{padding:12px;border:1px solid #b7c7bd;border-radius:10px;background:white;color:var(--ink);max-width:100%}label{display:block;font-size:14px;font-weight:650}input:focus-visible,button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #c79738;outline-offset:3px}h1,h2,h3,p{margin-top:0}h1{font:700 clamp(30px,4vw,47px)/1.15 Georgia,serif;margin-bottom:18px}h2{font:700 27px/1.3 Georgia,serif}h3{font-size:18px}small,.muted{color:var(--muted)}.shell{max-width:1120px;margin:auto;padding:28px}.top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:30px}.brand{font-weight:800;letter-spacing:-.5px}.brand b{display:inline-grid;place-items:center;background:var(--green);color:white;border-radius:12px;width:42px;height:42px;margin-right:12px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--green);margin-bottom:13px}.hero{display:grid;grid-template-columns:1fr 280px;gap:35px;align-items:center;margin:36px 0}.hero p{max-width:660px}.stamp{border:1px solid #cdd9cb;border-radius:24px;background:#e7eddf;padding:25px;text-align:center}.stamp strong{display:block;font:700 58px Georgia,serif}.selectors{display:grid;grid-template-columns:1fr 2fr;gap:20px;background:white;border:1px solid var(--line);padding:20px;border-radius:18px}.selectors select{display:block;width:100%;margin-top:6px}nav{display:flex;gap:8px;flex-wrap:wrap;margin:25px 0}nav button[aria-pressed=true]{background:var(--ink);color:white}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:28px;margin-bottom:18px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid .card{margin:0}.tag{display:inline-block;background:#eaf2e6;border-radius:7px;padding:3px 10px;font-size:12px;font-weight:700}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.options{display:grid;gap:12px;margin:20px 0}.option{text-align:left;display:flex;gap:14px;align-items:center;font-weight:500}.option span{background:#eff2ec;border-radius:8px;padding:3px 10px;font-weight:700}.option.selected{border:2px solid var(--green);background:#e9f3ec}.correct{background:#e7f3e9!important;border-color:#438956!important}.wrong{background:#fff0ed!important;border-color:#b45a48!important}.feedback{border-left:4px solid var(--green);padding:12px 16px;background:#eff5eb;border-radius:6px;margin-top:16px}.error{color:#9b382b}.progress{height:7px;background:#e5ebe3;border-radius:10px;overflow:hidden;margin:18px 0 25px}.progress i{display:block;background:#b59447;height:100%}blockquote{margin:20px 0;font:22px/1.8 Georgia,serif}.fill{line-height:3.4;margin:22px 0}.fill input{width:130px;margin:3px;padding:5px 9px}.login{max-width:460px;margin:7vh auto}.login input{width:100%;margin:6px 0 16px}.login button{width:100%}footer{font-size:12px;color:var(--muted);padding:30px 0}.score{font:700 60px Georgia,serif;color:var(--green)}[hidden]{display:none!important}@media(max-width:700px){.shell{padding:18px}.hero{grid-template-columns:1fr;gap:10px;margin:24px 0}.stamp{display:none}.selectors,.grid{grid-template-columns:1fr}.card{padding:20px}nav button{flex:1;padding:10px 12px}h1{font-size:34px}.top{margin-bottom:16px}.fill input{width:110px}}
 .fill-text{font-size:19px;line-height:2.7;margin:20px 0;overflow-wrap:anywhere}.fill-slot{display:inline-block;padding:5px 10px;margin:3px 2px;border:2px solid #bacbbd;line-height:1.5;font-weight:600;max-width:100%;overflow-wrap:anywhere}.fill-slot small{font-size:11px;opacity:.75;margin-right:4px}.fill-slot.active{outline:3px solid #b78b29;outline-offset:2px}.fill-slot.wrong{color:#9b2825!important;border-color:#bc4b41!important;background:#fff0ed!important}.fill-slot.correct{color:#195238}.fill-bank{display:flex;flex-wrap:wrap;gap:9px;padding:16px;border:1px dashed #b4c7b9;border-radius:14px;background:#f6f8f3}.fill-bank button{padding:9px 13px;overflow-wrap:anywhere;max-width:100%}#quoteSelect{display:block;width:100%;margin-top:6px}#fillSelected{font-size:14px}.actions button{max-width:100%}@media(max-width:700px){.fill-text{font-size:17px}.fill-slot{padding:5px 8px}.fill-bank{padding:12px;gap:8px}.actions{gap:8px}.actions button{padding:10px 12px}}
 /* Larger default type for classroom projection, without browser zoom. */
+.question-numbers{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.question-numbers button{min-width:48px;min-height:48px;padding:8px 12px}
+.question-numbers .answered{background:#eaf0e8}
+.question-numbers .checked{background:#d4e9dd;border-color:#17664e}
+.question-numbers [aria-current="step"]{outline:3px solid #17664e;outline-offset:2px}
+.question-numbers button:focus-visible{outline:3px solid #986600;outline-offset:2px}
 .login .password-toggle{display:flex;align-items:center;gap:.6em;width:fit-content;min-height:44px;margin:-8px 0 12px;cursor:pointer}
 .login .password-toggle input{width:1.15em;height:1.15em;margin:0;accent-color:var(--green);cursor:pointer}
 :root{--muted:#455e55}body{font-size:24px;line-height:1.65}.shell{max-width:1480px;padding:22px 30px}.top{margin-bottom:14px}.brand{font-size:22px}.hero{grid-template-columns:1fr;margin:14px 0 20px;gap:0}.hero h1{font-size:clamp(36px,3vw,46px);margin-bottom:10px}.hero p{max-width:none;font-size:19px;margin-bottom:0}.stamp{display:none}.eyebrow{font-size:16px;letter-spacing:1.3px;margin-bottom:8px}.selectors{padding:14px 18px;gap:18px}.selectors label,label{font-size:18px}.selectors select{font-size:20px;padding:10px}nav{margin:18px 0;gap:10px}nav button{font-size:21px;padding:11px 18px}.card{padding:26px}h2{font-size:clamp(32px,2.2vw,40px);line-height:1.35}h3{font-size:27px}.tag{font-size:17px}.option{font-size:26px;line-height:1.5;padding:16px 20px}.option span{font-size:22px}.options{gap:14px}.progress{margin:14px 0 22px}.feedback{font-size:23px}.feedback small,small{font-size:18px}.actions button,button,input{font-size:22px}.actions{gap:12px}blockquote{font-size:31px;line-height:1.8}.fill-text{font-size:29px;line-height:2.5}.fill-slot{font-size:25px;padding:7px 12px}.fill-slot small{font-size:16px;opacity:1}.fill-bank{gap:12px;padding:18px}.fill-bank button{font-size:25px;padding:10px 16px}#fillSelected{font-size:19px}#quoteSelect{font-size:21px}.login{max-width:570px}.login h1{font-size:46px}footer{font-size:16px}.grid .card{min-width:0}.card,.option,blockquote{overflow-wrap:anywhere}
@@ -2614,6 +2620,582 @@ const DATA={
         [
           "Dvije kutije · str. 47",
           "Razvrstaj zapise prema tome šta te čini sretnim ili nesretnim. U razredu svake sedmice primijenite poruku jedne sretne kartice i nakon 40 dana razgovarajte o učinku. Kod kuće izvuci sretnu karticu prije škole, pokušaj živjeti njenu poruku i po povratku dopuni kutije današnjim iskustvima."
+        ]
+      ]
+    },
+    {
+      "id": "strpljivost-kao-vrlina",
+      "title": "Strpljivost kao vrlina",
+      "pages": "48–51",
+      "questions": [
+        {
+          "q": "Koja iskušenja navodi početni ajet El-Bekare, 155?",
+          "options": [
+            "Strah, gladovanje i gubitak imanja, života i ljetine.",
+            "Samo bolest i usamljenost.",
+            "Samo nedostatak znanja i iskustva.",
+            "Samo gubitak ugleda među ljudima."
+          ],
+          "ex": "Ajet završava riječima koje donose radosnu vijest izdržljivima.",
+          "source": "str. 48 · Allah iskušava one koje voli",
+          "focus": false
+        },
+        {
+          "q": "Gdje je, prema kazivanju, živio Ejjub, a.s.?",
+          "options": [
+            "Na području današnje Sirije, u Betaniji između Damaska i Ezriata.",
+            "U Egiptu, između Kaira i Aleksandrije.",
+            "U Arabiji, između Mekke i Medine.",
+            "U Palestini, u gradu Jerusalemu."
+          ],
+          "ex": "Udžbenik uz kazivanje navodi zemlju i mjesto u kojem je Ejjub živio.",
+          "source": "str. 48 · Allah iskušava one koje voli",
+          "focus": false
+        },
+        {
+          "q": "Kako je Ejjub, a.s., pokazivao zahvalnost dok je imao obilje?",
+          "options": [
+            "Hranio je gladne, odijevao potrebne i brinuo se za radnike.",
+            "Darove je smatrao dokazom da ne može doživjeti iskušenje.",
+            "Pomagao je samo ljudima koji su mu mogli uzvratiti.",
+            "Svoje je bogatstvo koristio da se uzdigne iznad drugih."
+          ],
+          "ex": "Blagodati ga nisu učinile silnim i nezahvalnim. Svaki njegov radnik imao je kuću i pokućstvo.",
+          "source": "str. 48 · Allah iskušava one koje voli",
+          "focus": false
+        },
+        {
+          "q": "Koji slijed teškoća opisuje kazivanje o Ejjubu, a.s.?",
+          "options": [
+            "Suša i gubitak stoke i polja, smrt djece, zatim njegova teška bolest.",
+            "Najprije bolest, zatim odlazak u školu, pa gubitak znanja.",
+            "Najprije odlazak u rat, zatim gubitak prijestolja i vlasti.",
+            "Samo kratka suša poslije koje je odmah dobio veći imetak."
+          ],
+          "ex": "Kazivanje ističe da je Ejjub ostao zahvalan i u nizu teških iskušenja.",
+          "source": "str. 48 · Allah iskušava one koje voli",
+          "focus": false
+        },
+        {
+          "q": "Ko je brinuo o Ejjubu nakon što su ga prijatelji napustili?",
+          "options": [
+            "Njegova žena Rahma.",
+            "Njegov prijatelj koji ga je protjerao.",
+            "Stanovnici sela koji su ga svi slijedili.",
+            "Vladar koji mu je povjerio zemlju."
+          ],
+          "ex": "Rahma ga je odvela u pećinu i brinula se o njemu.",
+          "source": "str. 48 · Allah iskušava one koje voli",
+          "focus": false
+        },
+        {
+          "q": "Šta Ejjubova dova „Mene je nevolja snašla, a Ti si od milostivih Najmilostiviji!” pokazuje?",
+          "options": [
+            "Priznavanje vlastite nevolje i oslanjanje na Allahovu milost.",
+            "Uvjerenje da se nevolja mora skrivati i pred Allahom.",
+            "Zahtjev da drugi trpe jednako kao on.",
+            "Odustajanje od svake nade u pomoć."
+          ],
+          "ex": "U dovi se obraća Allahu i u teškom stanju prepoznaje Njegovu milost.",
+          "source": "str. 48 · Allah iskušava one koje voli",
+          "focus": false
+        },
+        {
+          "q": "Kako se kazivanje o Ejjubu, a.s., završava?",
+          "options": [
+            "Allah mu vraća zdravlje, daruje djecu i još veći imetak.",
+            "Ejjub zaboravlja zahvalnost čim dobije zdravlje.",
+            "Ejjub trajno odbija pomoć i ostaje bez nade.",
+            "Ejjub počinje prezirati ljude koji su ga napustili."
+          ],
+          "ex": "Ejjub ostaje primjer strpljivosti za buduća pokoljenja.",
+          "source": "str. 49 · Allah iskušava one koje voli",
+          "focus": false
+        },
+        {
+          "q": "Kasniš u školu, a gužva ti onemogućava da pređeš ulicu. Kako možeš pokazati strpljivost?",
+          "options": [
+            "Sačekati siguran prelazak i objasniti razlog kašnjenja.",
+            "Pretrčati ulicu jer je kašnjenje važnije od sigurnosti.",
+            "Vikati na vozače dok neko ne popusti.",
+            "Odustati od odlaska u školu čim se pojavi gužva."
+          ],
+          "ex": "Situacije iz rubrike traže primjenu strpljivosti u svakodnevnom ponašanju.",
+          "source": "str. 49 · Uradi, pokaži",
+          "focus": false
+        },
+        {
+          "q": "Kako lekcija određuje strpljivost?",
+          "options": [
+            "Kao odlučnost da istraješ u nečemu.",
+            "Kao odustajanje čim rezultat izostane.",
+            "Kao ravnodušnost prema svemu što se događa.",
+            "Kao čekanje da drugi ispune naše obaveze."
+          ],
+          "ex": "Istrajnost povezuje strpljivost s djelovanjem i ulaganjem truda.",
+          "source": "str. 50 · Lijepo je znati i ovo",
+          "focus": true
+        },
+        {
+          "q": "Kakvi su ljudi opisani u navodu El-Bekare, 177?",
+          "options": [
+            "Izdržljivi u neimaštini, bolesti i boju, iskreni i svjesni Allaha.",
+            "Izdržljivi samo kada imaju obilje i dobro zdravlje.",
+            "Oni koji vrijednost vjere mjere veličinom imetka.",
+            "Oni koji ružne postupke smatraju prihvatljivim u teškoći."
+          ],
+          "ex": "Navod povezuje izdržljivost s iskrenošću, strahopoštovanjem prema Allahu i klonjenjem ružnih postupaka.",
+          "source": "str. 50 · Lijepo je znati i ovo",
+          "focus": true
+        },
+        {
+          "q": "Šta čovjek, prema lekciji, otkriva pokazujući strpljivost?",
+          "options": [
+            "Stepen svoga vjerovanja.",
+            "Tačan broj budućih iskušenja.",
+            "Pravo da zanemari tuđe potrebe.",
+            "Sigurnost da više neće pogriješiti."
+          ],
+          "ex": "Veće vjerovanje prati prisutnija svijest o Bogu i Njegovom određenju.",
+          "source": "str. 50 · Lijepo je znati i ovo",
+          "focus": true
+        },
+        {
+          "q": "U kojim područjima čovjek može pokazivati strpljivost?",
+          "options": [
+            "U vjeri, ljutnji, tuzi, blagostanju i suzdržavanju od griješenja.",
+            "Samo u bolesti, žalosti i siromaštvu.",
+            "Samo u obavezama koje mu drugi zadaju.",
+            "U vjeri i tuzi, ali nikada u blagostanju."
+          ],
+          "ex": "Lekcija izričito uključuje i blagostanje, kada je čovjek sklon da se uzoholi.",
+          "source": "str. 50 · Lijepo je znati i ovo",
+          "focus": true
+        },
+        {
+          "q": "Šta je primjer strpljivosti u vjeri?",
+          "options": [
+            "Ustrajno slijediti Pravi put, izvršavati obaveze prema Allahu i čuvati se Njegovih zabrana.",
+            "Izvršavati obaveze samo kada ih svi drugi izvršavaju.",
+            "Čekati da obaveze postanu potpuno lake.",
+            "Prekinuti učenje čim se pojavi prva teškoća."
+          ],
+          "ex": "Ustrajnost obuhvata i izvršavanje dobra i čuvanje od zabranjenog.",
+          "source": "str. 50 · Lijepo je znati i ovo",
+          "focus": true
+        },
+        {
+          "q": "Kako se pokazuje strpljivost u ljutnji i tuzi?",
+          "options": [
+            "Savladavanjem sebe u teškim trenucima, kao što su bol, smrt ili nepravda.",
+            "Prenošenjem ljutnje na osobu koja nije kriva.",
+            "Uzvraćanjem svakom uvredom još većom uvredom.",
+            "Odbijanjem svakog razgovora o vlastitim osjećajima."
+          ],
+          "ex": "Lekcija naglašava savladavanje vlastite reakcije u neugodnim trenucima.",
+          "source": "str. 50 · Lijepo je znati i ovo",
+          "focus": true
+        },
+        {
+          "q": "Zašto lekcija upozorava da strpljivost može biti teška i u blagostanju?",
+          "options": [
+            "Zato što se čovjek lahko uzoholi.",
+            "Zato što u blagostanju prestaje obaveza zahvaljivanja.",
+            "Zato što svaki imetak nužno vodi nepravdi.",
+            "Zato što strpljivost vrijedi samo za siromašne."
+          ],
+          "ex": "Zahvaljivanje Uzvišenom Allahu način je pokazivanja strpljivosti u blagostanju.",
+          "source": "str. 50 · Lijepo je znati i ovo",
+          "focus": true
+        },
+        {
+          "q": "Dobio si nagradu za uspjeh. Koji postupak primjenjuje strpljivost u blagostanju?",
+          "options": [
+            "Zahvaliti Allahu i nastaviti odgovorno ispunjavati obaveze.",
+            "Zaključiti da ti tuđi savjet više nije potreban.",
+            "Ponižavati one koji nisu dobili nagradu.",
+            "Zanemariti obaveze jer je uspjeh već postignut."
+          ],
+          "ex": "Dar i uspjeh prilika su za zahvalnost i čuvanje od oholosti.",
+          "source": "str. 50 · Lijepo je znati i ovo",
+          "focus": true
+        },
+        {
+          "q": "Koji primjeri u lekciji objašnjavaju suzdržavanje od griješenja?",
+          "options": [
+            "Ustezanje od laži, uvreda i prevara.",
+            "Ustezanje od pomoći, učenja i zahvalnosti.",
+            "Odgađanje istine dok nam ne postane korisna.",
+            "Prepuštanje drugima da odgovaraju za naše postupke."
+          ],
+          "ex": "Ovaj oblik strpljivosti vježba se svakodnevnim odbijanjem ružnih djela.",
+          "source": "str. 50 · Lijepo je znati i ovo",
+          "focus": true
+        },
+        {
+          "q": "Šta nam je potrebno kada želimo biti strpljivi?",
+          "options": [
+            "Volja i zadovoljstvo Božijom odredbom.",
+            "Obećanje da neće biti nikakvih teškoća.",
+            "Potpuna saglasnost svih ljudi s nama.",
+            "Mogućnost da odmah promijenimo svaku okolnost."
+          ],
+          "ex": "Prihvatanje Božije odredbe u tekstu je povezano s voljom da istrajemo.",
+          "source": "str. 50 · Lijepo je znati i ovo",
+          "focus": true
+        },
+        {
+          "q": "Šta ajet Alu ’Imran, 186 savjetuje vjernicima koji slušaju mnoge uvrede?",
+          "options": [
+            "Da izdrže i Allaha se boje.",
+            "Da uvijek odmah uzvrate istom uvredom.",
+            "Da svoja djela prilagode ljutnji drugih.",
+            "Da vrijednost vjere mjere time koliko ih drugi hvale."
+          ],
+          "ex": "Izdržljivost i svijest o Allahu opisane su kao postupanje ljudi jake volje.",
+          "source": "str. 50 · Lijepo je znati i ovo",
+          "focus": true
+        },
+        {
+          "q": "Na koje primjere lekcija upućuje kada nas snađu tuga, usamljenost ili izazovi griješenja?",
+          "options": [
+            "Na Ejjuba, a.s., i ostale poslanike.",
+            "Samo na najbogatije ljude iz okruženja.",
+            "Na osobe koje nikada nisu doživjele teškoću.",
+            "Na ljude koji su u svakoj raspravi glasniji od drugih."
+          ],
+          "ex": "Poslanici pružaju primjere strpljivosti i oslanjanja na Allaha.",
+          "source": "str. 50 · Lijepo je znati i ovo",
+          "focus": true
+        },
+        {
+          "q": "Koje osobine zaključak povezuje s uspješnim nošenjem s iskušenjima?",
+          "options": [
+            "Snažnu vjeru, strpljivost, ustrajnost i odlučnost.",
+            "Nestrpljenje, oholost i potrebu za pohvalom.",
+            "Povlačenje od svake obaveze i ravnodušnost.",
+            "Takmičenje u imetku i izbjegavanje odgovornosti."
+          ],
+          "ex": "Ove osobine dopunjuju jedna drugu pri suočavanju s teškoćama.",
+          "source": "str. 50 · Lijepo je znati i ovo",
+          "focus": true
+        },
+        {
+          "q": "Ko je autor pjesme „Strpljenje” i koju osobinu preporučuje?",
+          "options": [
+            "Husnija Krunić, strpljivost.",
+            "Husnija Krunić, oholost.",
+            "Ejjub, a.s., ravnodušnost.",
+            "Rahma, žurbu pri odlučivanju."
+          ],
+          "ex": "Pjesma povezuje strpljivo čekanje s kasnijom radošću.",
+          "source": "str. 50 · Pjesma Strpljenje",
+          "focus": true
+        },
+        {
+          "q": "Koji postupak odgovara stihu „Kada budeš pozvan tek tada ulazi”?",
+          "options": [
+            "Sačekati poziv prije ulaska.",
+            "Ući odmah jer je čekanje gubitak vremena.",
+            "Tražiti prednost pred svima koji čekaju.",
+            "Odustati od ulaska čim se malo pričeka."
+          ],
+          "ex": "Završni stihovi podsjećaju na svijest da Allah prati svaki naš korak.",
+          "source": "str. 50 · Pjesma Strpljenje",
+          "focus": true
+        },
+        {
+          "q": "Kako možeš graditi strpljivost kod sebe?",
+          "options": [
+            "Vježbati smirenu reakciju, ustrajati u obavezama i razmišljati o svojim postupcima.",
+            "Čekati da se osobina sama razvije bez vježbanja.",
+            "Izbjegavati svaku obavezu koja traži trud.",
+            "Procjenjivati samo tuđe reakcije i zanemariti svoje."
+          ],
+          "ex": "Rubrika traži da obrazložimo kako razvijamo ovu osobinu i gdje je pokazujemo.",
+          "source": "str. 50 · Razgovarajmo o strpljivosti",
+          "focus": true
+        },
+        {
+          "q": "Šta izdržljivi govore kada ih zadesi nevolja, prema navodu El-Bekare, 155–157?",
+          "options": [
+            "Mi smo Allahovi i mi ćemo se Njemu vratiti.",
+            "Naši darovi pripadaju samo nama.",
+            "Nevolja uklanja svaku mogućnost nade.",
+            "Odgovornost za sve naše postupke imaju drugi."
+          ],
+          "ex": "Navod povezuje sjećanje na Allaha s podnošenjem nevolje.",
+          "source": "str. 51 · O strpljivosti je rečeno",
+          "focus": true
+        },
+        {
+          "q": "Šta isti navod obećava izdržljivima?",
+          "options": [
+            "Oprost Gospodara, milost i Pravi put.",
+            "Život u kojem više nikada neće imati obaveze.",
+            "Prednost nad svakim drugim čovjekom u imetku.",
+            "Oslobađanje od odgovornosti za buduće postupke."
+          ],
+          "ex": "U nastavku su spomenuti oprost, milost i usmjerenost na Pravi put.",
+          "source": "str. 51 · O strpljivosti je rečeno",
+          "focus": true
+        },
+        {
+          "q": "Koju poruku nosi navod iz sure El-Enfal, 46?",
+          "options": [
+            "Budite strpljivi, jer je Allah sa strpljivima.",
+            "Strpljivost treba odgoditi dok ne prođe iskušenje.",
+            "Svaka teškoća pokazuje da treba prestati pokušavati.",
+            "Allahovu podršku određuje veličina imetka."
+          ],
+          "ex": "Ovaj kratki navod ohrabruje istrajavanje u strpljivosti.",
+          "source": "str. 51 · O strpljivosti je rečeno",
+          "focus": true
+        },
+        {
+          "q": "S kojom osobinom hadis „Kada bi čovjek bio strpljiv...” povezuje strpljivost?",
+          "options": [
+            "S plemenitošću.",
+            "S ohološću.",
+            "S ravnodušnošću.",
+            "S gramzivošću."
+          ],
+          "ex": "Navod završava porukom da Allah voli strpljive.",
+          "source": "str. 51 · O strpljivosti je rečeno",
+          "focus": true
+        },
+        {
+          "q": "Šta se, prema hadisu o kušnji Allahovog roba, iskušava?",
+          "options": [
+            "Njegova pokornost i pobožnost.",
+            "Samo veličina njegovog imetka.",
+            "Njegova sposobnost da ponižava druge.",
+            "Samo ugled koji ima u svom mjestu."
+          ],
+          "ex": "Udžbenik navodi kušnju u vezi s Allahovom ljubavlju prema Svome robu.",
+          "source": "str. 51 · O strpljivosti je rečeno",
+          "focus": true
+        },
+        {
+          "q": "Koja se vrlina u kratkim hadisima naziva „moja odjeća i moja vrlina” te najvećim i najboljim darom?",
+          "options": [
+            "Sabur, odnosno strpljivost.",
+            "Imetak, odnosno bogatstvo.",
+            "Slava, odnosno ugled.",
+            "Snaga, odnosno nadmoć."
+          ],
+          "ex": "Dva navoda ističu vrijednost sabura.",
+          "source": "str. 51 · O strpljivosti je rečeno",
+          "focus": true
+        },
+        {
+          "q": "Šta se u posljednjem hadisu iz ove rubrike naziva ibadetom?",
+          "options": [
+            "Iščekivanje radosti nakon žalosti sa strpljivošću.",
+            "Svako čekanje bez obzira na namjeru i postupke.",
+            "Odgađanje svih obaveza dok žalost ne prođe.",
+            "Okrivljavanje drugih za svaku nevolju."
+          ],
+          "ex": "Navod povezuje nadu u radost sa strpljivim podnošenjem žalosti.",
+          "source": "str. 51 · O strpljivosti je rečeno",
+          "focus": true
+        },
+        {
+          "q": "Šta predstavlja crveno svjetlo u semaforu strpljivosti?",
+          "options": [
+            "Stani, razmisli prije reakcije i sjeti se Uzvišenog Allaha.",
+            "Odmah primijeni prvo rješenje koje ti padne na pamet.",
+            "Razmisli samo o tome kako ćeš uzvratiti.",
+            "Trajno odustani od rješavanja problema."
+          ],
+          "ex": "Crveno svjetlo zaustavlja naglu reakciju.",
+          "source": "str. 51 · Uradi, pokaži · semafor",
+          "focus": true
+        },
+        {
+          "q": "Koje korake obuhvata žuto svjetlo?",
+          "options": [
+            "Uoči problem i osjećaje, razmišljaj o pozitivnom rezultatu, rješenjima i posljedicama.",
+            "Reagiraj odmah, pa tek poslije razmisli o osjećajima.",
+            "Sjeti se samo svog cilja i zanemari posljedice.",
+            "Čekaj da neko drugi preuzme svu odgovornost."
+          ],
+          "ex": "Žuto svjetlo služi promišljanju prije djelovanja.",
+          "source": "str. 51 · Uradi, pokaži · semafor",
+          "focus": true
+        },
+        {
+          "q": "Šta se radi na zelenom svjetlu?",
+          "options": [
+            "Reagira se i pokušava primijeniti najbolje rješenje.",
+            "Ponovo se uzvraća prvobitnom ljutnjom.",
+            "Zanemare se sva ranija razmišljanja.",
+            "Ostaje se trajno u čekanju bez postupka."
+          ],
+          "ex": "Zeleno svjetlo označava promišljenu akciju.",
+          "source": "str. 51 · Uradi, pokaži · semafor",
+          "focus": true
+        },
+        {
+          "q": "Koji redoslijed primjenjuje semafor kada te neko uvrijedi?",
+          "options": [
+            "Zastani i sjeti se Allaha, razmotri osjećaje i posljedice, pa primijeni najbolje rješenje.",
+            "Odmah uzvrati, zatim razmisli, pa pokušaj zaboraviti.",
+            "Prvo okrivi drugoga, zatim provjeri šta se desilo.",
+            "Sakrij problem i čekaj da se svaka okolnost sama promijeni."
+          ],
+          "ex": "Redoslijed crveno–žuto–zeleno vodi od zaustavljanja nagle reakcije do izbora postupka.",
+          "source": "str. 51 · Uradi, pokaži · semafor",
+          "focus": true
+        },
+        {
+          "q": "Zašto na žutom svjetlu razmišljamo o posljedicama mogućih rješenja?",
+          "options": [
+            "Da prije djelovanja procijenimo šta naši postupci mogu izazvati.",
+            "Da opravdamo rješenje koje najviše povređuje drugoga.",
+            "Da bismo svako rješenje odgodili zauvijek.",
+            "Da bismo odgovornost za izbor prenijeli na drugove."
+          ],
+          "ex": "Razmišljanje o posljedicama pomaže pri izboru najboljeg rješenja.",
+          "source": "str. 51 · Uradi, pokaži · semafor",
+          "focus": true
+        },
+        {
+          "q": "Koju skalu učestalosti koristi tabela za samoprocjenu?",
+          "options": [
+            "Uvijek, često, ponekad, nikad.",
+            "Odličan, vrlo dobar, dobar, dovoljan.",
+            "Tačno, netačno, nepoznato, nepotrebno.",
+            "Danas, jučer, sutra, prekosutra."
+          ],
+          "ex": "Učenik označava polje koje odgovara njegovom ponašanju.",
+          "source": "str. 51 · Odaberi zadaću · samoprocjena",
+          "focus": true
+        },
+        {
+          "q": "Koji niz sadrži samo djela iz tabele za samoprocjenu?",
+          "options": [
+            "Obavljam namaze, govorim istinu, pomažem ljudima i izbjegavam psovku.",
+            "Kupujem poklone, putujem često, skupljam novac i osvajam nagrade.",
+            "Čitam kartu Sirije, učim datume, brojim stihove i crtam pećinu.",
+            "Mjerim vrijeme čekanja, popisujem gradove, računam imetak i ocjenjujem drugove."
+          ],
+          "ex": "Tabela obuhvata i sjećanje na Allaha, školski uspjeh i zahvalnost.",
+          "source": "str. 51 · Odaberi zadaću · samoprocjena",
+          "focus": true
+        },
+        {
+          "q": "Kako odgovorno popuniti stavke „Okrivljujem druge za svoje nevolje” i „Plačem u bolesti”?",
+          "options": [
+            "Iskreno označiti koliko često se tako ponašam i razmisliti o vlastitim reakcijama.",
+            "Svuda označiti „uvijek” jer je svaka stavka idealno ponašanje.",
+            "Popuniti tabelu prema onome što će drugovi pohvaliti.",
+            "Izabrati odgovore umjesto drugoga i ocijeniti njegovu vjeru."
+          ],
+          "ex": "Tabela traži samoprocjenu različitih reakcija. Iskren odgovor je osnova za razmišljanje o sebi.",
+          "source": "str. 51 · Odaberi zadaću · samoprocjena",
+          "focus": true
+        },
+        {
+          "q": "Koja dva zadatka uz tabelu zaključuju lekciju?",
+          "options": [
+            "Izdvojiti pouke iz Ejjubovog života i napisati pjesmu o strpljivosti.",
+            "Sastaviti Medinsku povelju i naučiti datume deklaracija.",
+            "Prepisati kartu Sirije i izračunati vrijednost Ejjubovog imetka.",
+            "Napisati samo naslov lekcije i nabrojati boje na fotografijama."
+          ],
+          "ex": "Zadaća povezuje pouke kazivanja, kreativno izražavanje i samoprocjenu.",
+          "source": "str. 51 · Odaberi zadaću · samoprocjena",
+          "focus": true
+        }
+      ],
+      "quotes": [
+        [
+          "Iskušenja i izdržljivost · ajet",
+          "Mi ćemo vas dovoditi u iskušenje malo sa strahom i gladovanjem i time što ćete gubiti imanje, i živote, i ljetine. A ti obraduj izdržljive.",
+          "El-Bekare, 155 · str. 48"
+        ],
+        [
+          "Ejjubova dova",
+          "Mene je nevolja snašla, a Ti si od milostivih Najmilostiviji!",
+          "Dova navedena u kazivanju · str. 48"
+        ],
+        [
+          "Osobine izdržljivih · ajet",
+          "Oni koji su izdržljivi u neimaštini, i u bolesti, i u boju ljutom. Oni su iskreni vjernici, i oni se Allaha boje i ružnih postupaka klone.",
+          "El-Bekare, 177 · odlomak, str. 50"
+        ],
+        [
+          "Volja i izdržljivost · ajet",
+          "I slušat ćete doista mnoge uvrede od onih kojima je dana knjiga prije vas, a i od mnogobožaca. I ako budete izdržali i Allaha se bojali, pa tako trebaju postupiti oni koji su jakom voljom obdareni.",
+          "Alu ’Imran, 186 · odlomak, str. 50"
+        ],
+        [
+          "Riječi izdržljivih · ajeti",
+          "A ti obraduj izdržljive, one koji, kad ih kakva nevolja zadesi, samo kažu: Mi smo Allahovi i mi ćemo se Njemu vratiti, Njih čeka oprost od Gospodara njihova i milost, oni su na Pravome putu.",
+          "El-Bekare, 155–157 · odlomak prema udžbeniku, str. 51"
+        ],
+        [
+          "Allah je sa strpljivima · ajet",
+          "Budite strpljivi, zaista je Allah sa strpljivima.",
+          "El-Enfal, 46 · odlomak, str. 51"
+        ],
+        [
+          "Strpljivost i plemenitost · hadis",
+          "Kada bi čovjek bio strpljiv, postao bi plemenit, a Allah voli strpljive.",
+          "O strpljivosti je rečeno · str. 51"
+        ],
+        [
+          "Kušnja i pokornost · hadis",
+          "Kada Allah zavoli Svoga roba, On mu dadne neku kušnju da bi iskušao njegovu pokornost i pobožnost.",
+          "O strpljivosti je rečeno · str. 51"
+        ],
+        [
+          "Sabur kao vrlina · hadis",
+          "Sabur je moja odjeća i moja vrlina.",
+          "O strpljivosti je rečeno · str. 51"
+        ],
+        [
+          "Dar sabura · hadis",
+          "Nikome nije dat veći i bolji dar od sabura.",
+          "O strpljivosti je rečeno · str. 51"
+        ],
+        [
+          "Strpljivo iščekivanje radosti · hadis",
+          "Iščekivanje radosti nakon žalosti sa strpljivošću jeste ibadet.",
+          "O strpljivosti je rečeno · str. 51"
+        ],
+        [
+          "Strpljenje · pjesma",
+          "Trebaš biti strpljiv kada nešto želiš, Jer ćeš nakon toga ti da se veseliš. Kada budeš pozvan tek tada ulazi, Znaj da Allah dragi svaki korak pazi.",
+          "Husnija Krunić · str. 50"
+        ]
+      ],
+      "quoteNote": "Navodi prate udžbenik. Pet tekstova iz rubrike „O strpljivosti je rečeno” označeno je kao hadis prema udžbeniku. Dova i pjesma označene su zasebno.",
+      "summary": [
+        [
+          "Ejjub i Rahma · str. 48–49",
+          "Ejjub, a.s., živio je na području današnje Sirije. Blagostanje je pratio zahvalnošću i dobročinstvom. U gubicima i bolesti ostao je strpljiv i nadao se Allahovoj pomoći. Rahma je brinula o njemu. Allah mu je ponovo darovao zdravlje, djecu i veći imetak."
+        ],
+        [
+          "Značenje i vrste strpljivosti · str. 50",
+          "Strpljivost je odlučnost da istraješ u nečemu. Pokazuje se u vjeri, ljutnji, tuzi, blagostanju i suzdržavanju od griješenja. U vjeri istrajavamo u obavezama, u ljutnji savladavamo reakciju, u blagostanju zahvaljujemo, a od laži, uvreda i prevara se ustežemo."
+        ],
+        [
+          "Vjera, volja i odredba · str. 50",
+          "Strpljivost otkriva stepen vjerovanja i povezuje se sa sviješću o Bogu i Njegovom određenju. Potrebni su volja i zadovoljstvo Božijom odredbom. Snažna vjera, strpljivost, ustrajnost i odlučnost pomažu pri suočavanju s iskušenjima."
+        ],
+        [
+          "Ajeti i hadisi · str. 50–51",
+          "Izdržljivima su obećani oprost i milost. El-Enfal, 46 poručuje da je Allah sa strpljivima. Hadiske poruke iz udžbenika povezuju strpljivost s plemenitošću, pokornošću i pobožnošću. Sabur je istaknut kao vrijedan dar, a strpljivo iščekivanje radosti nakon žalosti kao ibadet."
+        ],
+        [
+          "Semafor strpljivosti · str. 51",
+          "CRVENO — stani, razmisli prije reakcije i sjeti se Uzvišenog Allaha. ŽUTO — uoči problem i osjećaje, razmišljaj o pozitivnom rezultatu, rješenjima i posljedicama. ZELENO — reagiraj i pokušaj primijeniti najbolje rješenje."
+        ],
+        [
+          "Pjesma i samoprocjena · str. 50–51",
+          "Husnija Krunić u pjesmi „Strpljenje” povezuje čekanje s radošću i obzirnim ponašanjem. Za zadaću izdvoji pouke iz Ejjubovog života, napiši svoju pjesmu i procijeni ponašanje na skali uvijek, često, ponekad, nikad. Razmisli o sjećanju na Allaha, namazu, istini, školskom uspjehu, okrivljavanju drugih, pomaganju, zahvalnosti, plakanju u bolesti i izbjegavanju psovke."
         ]
       ]
     }
@@ -5405,13 +5987,98 @@ document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{tab=b.dataset.
 function updateBook(){const d=current();$('#lessonTitle').textContent=d.title;$('#intro').textContent=`${grade}. razred · stranice ${d.pages}. Sažetak, ${d.questions.length} pitanja i vježbe za razumijevanje najvažnijih poruka lekcije.`;$('#gradeBadge').textContent=grade+'.';$('#lesson').innerHTML=DATA[grade].map((l,i)=>`<option value="${i}" ${i===lessonIndex?'selected':''}>${esc(l.title)} · str. ${l.pages}</option>`).join('');render()}
 function render(){document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tab===tab));if(tab==='summary')summary();if(tab==='quiz')quiz();if(tab==='quotes')quotes();if(tab==='fill')fill()}
 function summary(){$('#content').innerHTML=`<div class="row" style="margin-bottom:18px"><h2>Razumij prije nego odgovoriš.</h2><span class="tag">Stranice ${current().pages}</span></div><div class="grid">${current().summary.map((s,i)=>`<article class="card"><div class="eyebrow">0${i+1} / ${i>=2?'Zapamti i primijeni':'Pročitaj i razumij'}</div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></article>`).join('')}</div><div class="card" style="margin-top:18px"><strong>Spreman/spremna za provjeru?</strong><p class="muted">${current().questions.filter(q=>q.focus).length} od ${current().questions.length} pitanja posvećeno je završnom dijelu, važnim poukama i njihovoj primjeni.</p><button class="primary" id="start">Započni kviz</button></div>`;$('#start').onclick=()=>{tab='quiz';render()}}
-function newRun(){return {items:current().questions.map(q=>({...q,choices:shuffle(q.options)})),answers:Array(40).fill(null),checked:Array(40).fill(false),index:0,done:false}}
-function quiz(){if(!runs[runKey()])runs[runKey()]=newRun();const r=runs[runKey()];if(r.done){results();return}const i=r.index,q=r.items[i],checked=r.checked[i];$('#content').innerHTML=`<section class="card"><div class="row"><span class="eyebrow">Pitanje ${i+1} / 40</span><span class="tag">${q.focus?'Najvažnije pouke':'Razumijevanje teksta'}</span></div><div class="progress"><i style="width:${(i+1)/40*100}%"></i></div><h2>${esc(q.q)}</h2><div class="options">${q.choices.map((a,j)=>`<button class="option ${r.answers[i]===a?'selected':''} ${checked&&a===q.options[0]?'correct':''} ${checked&&r.answers[i]===a&&a!==q.options[0]?'wrong':''}" data-answer="${j}" ${checked?'disabled':''} aria-pressed="${r.answers[i]===a}"><span>${'ABCD'[j]}</span>${esc(a)}</button>`).join('')}</div>${checked?`<div class="feedback" role="status"><strong>${r.answers[i]===q.options[0]?'Tačno!':'Pokušaj zapamtiti ovu poruku.'}</strong><br>Tačan odgovor: ${esc(q.options[0])}${q.ex?`<p>${esc(q.ex)}</p>`:''}<br><small>Udžbenik, ${esc(q.source)}.</small></div>`:''}<div class="actions"><button id="prev" ${i===0?'disabled':''}>← Prethodno</button>${checked?`<button class="primary" id="next">${i===39?'Pogledaj rezultat':'Sljedeće →'}</button>`:`<button class="primary" id="check" ${r.answers[i]===null?'disabled':''}>Provjeri odgovor</button>`}</div><p class="muted" style="margin-top:18px;font-size:13px">Jedan tačan odgovor po pitanju. Rezultat računa prvi provjereni odgovor.</p></section>`;document.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>{r.answers[i]=q.choices[+b.dataset.answer];quiz()});$('#prev').onclick=()=>{r.index--;quiz()};if($('#check'))$('#check').onclick=()=>{r.checked[i]=true;quiz()};if($('#next'))$('#next').onclick=()=>{if(i===39){r.done=true;results()}else{r.index++;quiz()}}}
-function results(){const r=runs[runKey()],wrong=r.items.map((q,i)=>i).filter(i=>r.answers[i]!==r.items[i].options[0]),score=40-wrong.length;$('#content').innerHTML=`<section class="card"><div class="eyebrow">Tvoj rezultat</div><div class="score">${score} / 40</div><h2>${score===40?'Odlično, sve je tačno!':'Svaki pokušaj je prilika za učenje.'}</h2><p>Tačno ${Math.round(score/40*100)}% odgovora. ${wrong.length?'Pročitaj odgovore za pitanja koja treba ponoviti.':'Sve važne poruke uspješno su ponovljene.'}</p><button class="primary" id="retry">Ponovi kviz</button></section>${wrong.map(i=>`<article class="card"><h3>${i+1}. ${esc(r.items[i].q)}</h3><p>Tvoj odgovor: ${esc(r.answers[i]||'Bez odgovora')}</p><p><strong>Tačno: ${esc(r.items[i].options[0])}</strong></p><small>Udžbenik, ${esc(r.items[i].source)}.</small></article>`).join('')}`;$('#retry').onclick=()=>{runs[runKey()]=newRun();quiz()}}
+function newRun(){
+ const items=current().questions.map(q=>({...q,choices:shuffle(q.options)}));
+ return {items,answers:Array(items.length).fill(null),checked:Array(items.length).fill(false),index:0,done:false};
+}
+function questionNumbers(run){
+ return '<nav class="question-numbers" aria-label="Odaberi pitanje">'+run.items.map((q,i)=>{
+  const status=run.checked[i]?'provjereno':run.answers[i]!==null?'odabrano':'bez odgovora';
+  return `<button type="button" data-question="${i}" class="${run.checked[i]?'checked':run.answers[i]!==null?'answered':''}" ${i===run.index?'aria-current="step"':''} aria-label="Pitanje ${i+1}, ${status}">${i+1}${run.checked[i]?'<span aria-hidden="true"> ✓</span>':''}</button>`;
+ }).join('')+'</nav>';
+}
+function bindQuestionNumbers(run){
+ document.querySelectorAll('[data-question]').forEach(button=>{
+  button.onclick=()=>{
+   run.index=Number(button.dataset.question);
+   run.done=false;
+   quiz();
+   $('#quizQuestion').focus();
+  };
+ });
+}
+function quiz(){
+ if(!runs[runKey()])runs[runKey()]=newRun();
+ const run=runs[runKey()];
+ if(run.done){results();return;}
+ const index=run.index,question=run.items[index],checked=run.checked[index];
+ const total=run.items.length,completed=run.checked.filter(Boolean).length;
+ $('#content').innerHTML=`<section class="card">
+  <div class="row"><span class="eyebrow">Pitanje ${index+1} / ${total}</span><span class="tag">Provjereno ${completed} / ${total}</span></div>
+  <div class="progress"><i style="width:${completed/total*100}%"></i></div>
+  <h2 id="quizQuestion" tabindex="-1">${esc(question.q)}</h2>
+  <div class="options">${question.choices.map((answer,i)=>`
+   <button type="button" class="option ${run.answers[index]===answer?'selected':''} ${checked&&answer===question.options[0]?'correct':''} ${checked&&run.answers[index]===answer&&answer!==question.options[0]?'wrong':''}" data-answer="${i}" ${checked?'disabled':''} aria-pressed="${run.answers[index]===answer}">
+    <span>${'ABCD'[i]}</span>${esc(answer)}
+   </button>`).join('')}</div>
+  ${checked?`<div class="feedback" role="status"><strong>${run.answers[index]===question.options[0]?'Tačno!':'Pokušaj zapamtiti ovu poruku.'}</strong><br>Tačan odgovor: ${esc(question.options[0])}${question.ex?`<p>${esc(question.ex)}</p>`:''}<br><small>Udžbenik, ${esc(question.source)}.</small></div>`:''}
+  <div class="actions">
+   <button type="button" id="prev" ${index===0?'disabled':''}>← Prethodno</button>
+   <button type="button" class="primary" id="check" ${checked||run.answers[index]===null?'disabled':''}>Provjeri odgovor</button>
+   <button type="button" id="next">${index===total-1?'Pogledaj rezultat':'Sljedeće →'}</button>
+   ${index<total-1?'<button type="button" id="showResults">Pogledaj rezultat</button>':''}
+  </div>
+  <p class="muted">Odaberi bilo koji broj pitanja. ✓ označava provjeren odgovor. Rezultat računa prvi provjereni odgovor.</p>
+  ${questionNumbers(run)}
+ </section>`;
+ document.querySelectorAll('[data-answer]').forEach(button=>{
+  button.onclick=()=>{
+   run.answers[index]=question.choices[Number(button.dataset.answer)];
+   quiz();
+  };
+ });
+ $('#check').onclick=()=>{run.checked[index]=true;quiz();};
+ $('#prev').onclick=()=>{run.index--;quiz();$('#quizQuestion').focus();};
+ $('#next').onclick=()=>{
+  if(index===total-1){run.done=true;results();}
+  else{run.index++;quiz();$('#quizQuestion').focus();}
+ };
+ if($('#showResults'))$('#showResults').onclick=()=>{run.done=true;results();};
+ bindQuestionNumbers(run);
+}
+function results(){
+ const run=runs[runKey()],total=run.items.length;
+ const completed=run.checked.filter(Boolean).length;
+ const score=run.items.filter((q,i)=>run.checked[i]&&run.answers[i]===q.options[0]).length;
+ const wrong=run.items.map((_,i)=>i).filter(i=>run.checked[i]&&run.answers[i]!==run.items[i].options[0]);
+ const remaining=total-completed;
+ $('#content').innerHTML=`<section class="card">
+  <div class="eyebrow">${remaining?'Dosadašnji rezultat':'Tvoj rezultat'}</div>
+  <div class="score">${score} / ${total}</div>
+  <h2>${score===total?'Odlično, sve je tačno!':remaining?'Nastavi kada želiš.':'Svaki pokušaj je prilika za učenje.'}</h2>
+  <p>Provjereno ${completed} od ${total} pitanja. ${remaining?`Preostalo za provjeru: ${remaining}.`:`Tačno ${Math.round(score/total*100)}% odgovora.`}</p>
+  <div class="actions">${remaining?'<button type="button" class="primary" id="continueQuiz">Nastavi neprovjerena pitanja</button>':''}<button type="button" id="retry">Ponovi kviz</button></div>
+  ${questionNumbers(run)}
+ </section>${wrong.map(i=>`<article class="card">
+  <h3>${i+1}. ${esc(run.items[i].q)}</h3>
+  <p>Tvoj odgovor: ${esc(run.answers[i])}</p>
+  <p><strong>Tačno: ${esc(run.items[i].options[0])}</strong></p>
+  ${run.items[i].ex?`<p>${esc(run.items[i].ex)}</p>`:''}
+  <small>Udžbenik, ${esc(run.items[i].source)}.</small>
+ </article>`).join('')}`;
+ if($('#continueQuiz'))$('#continueQuiz').onclick=()=>{
+  run.index=run.checked.indexOf(false);
+  run.done=false;
+  quiz();
+ };
+ $('#retry').onclick=()=>{runs[runKey()]=newRun();quiz();};
+ bindQuestionNumbers(run);
+}
+
 function quotes(){$('#content').innerHTML=`<h2>Ajeti, hadisi i dove</h2><p class="muted">${esc(current().quoteNote)}</p>${current().quotes.map(q=>`<article class="card"><span class="tag">${esc(q[0])}</span><blockquote>„${esc(q[1])}”</blockquote><small>Udžbenik, ${esc(q[2])}.</small></article>`).join('')}`}
 const norm=s=>s.toLocaleLowerCase('bs').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'dj').replace(/[^a-z0-9]/g,'');
 // Shared choice-based completion for both grades; texts retain their original case.
-const FILL_SPECS={"6": {"potrebe": [{"tokens": ["Djela", "se", "prosuđuju", "prema", "namjeri", "(nijjetu)", "i", "svako", "će", "imati", "ono", "što", "je", "naumio."], "holes": [2, 4, 5, 13], "extras": ["Djela", "imati"]}, {"tokens": ["Allahu", "moj,", "Tvojoj", "milosti", "se", "nadam", "i", "ne", "prepuštaj", "me", "samoj", "sebi", "ni", "koliko", "je", "treptaj", "oka.", "Popravi", "svako", "moje", "stanje,", "nema", "Boga", "osim", "tebe."], "holes": [0, 3, 8, 15, 17, 20], "extras": ["Tvojoj", "nadam"]}, {"tokens": ["Bože", "otvori", "mi", "vrata", "Svoje", "milosti", "i", "olakšaj", "mi", "vrata", "Tvoje", "opskrbe."], "holes": [5, 11], "extras": ["olakšaj", "otvori"]}], "ljutnja": [{"tokens": ["Kada", "se", "naljutiš,", "ako", "si", "stajao", "sjedi,", "ako", "si", "sjedio,", "onda", "se", "nasloni,", "a", "ako", "si", "naslonjen,", "onda", "lezi."], "holes": [2, 5, 9, 12, 16], "extras": ["sjedi,", "lezi."]}, {"tokens": ["Čovječe,", "sjeti", "se", "mene", "kada", "si", "ljut,", "Ja", "ću", "se", "tebe", "sjetiti", "u", "Svojoj", "ljutnji", "i", "neću", "te", "kazniti", "s", "onima", "koje", "budem", "kaznio."], "holes": [0, 6, 11, 14, 18, 23], "extras": ["neću", "budem"]}, {"tokens": ["Allahu", "moj,", "Gospodaru", "vjerovjesnika", "Muhammeda,", "oprosti", "mi", "grijehe,", "odagnaj", "moju", "ljutnju", "i", "zaštiti", "me", "od", "kušnji", "koje", "vode", "zabludi."], "holes": [3, 5, 7, 12, 18], "extras": ["ljutnju", "odagnaj"]}, {"tokens": ["Ko", "kontrolira", "ljutnju,", "Allah", "će", "od", "njega", "otkloniti", "kaznu."], "holes": [1, 7], "extras": ["ljutnju,", "Allah"]}, {"tokens": ["Kada", "neko", "od", "vas", "osjeti", "ljutnju,", "neka", "uzme", "abdest", "jer", "je", "ljutnja", "od", "vatre."], "holes": [4, 5, 8, 11], "extras": ["vatre.", "neka"]}, {"tokens": ["Kada", "se", "dvojica", "počnu", "vrijeđati,", "grijeh", "se", "piše", "onome", "ko", "je", "započeo", "sve", "dok", "povrijeđeni", "ne", "pređe", "granicu."], "holes": [2, 4, 11, 14, 17], "extras": ["grijeh", "počnu"]}, {"tokens": ["Zavađeni", "su", "kao", "dva", "šejtana", "koja", "se", "nadmeću."], "holes": [0, 7], "extras": ["šejtana", "dva"]}, {"tokens": ["Ko", "zaustavi", "ljutnju", "koju", "bi", "mogao", "provesti,", "Allah", "će", "mu", "srce", "na", "Kijametskom", "danu", "ispuniti", "sigurnošću", "i", "vjerom."], "holes": [1, 6, 12, 14, 15], "extras": ["ljutnju", "vjerom."]}], "nepravda-pravda": [{"tokens": ["Činjenje", "nepravde", "povlači", "za", "sobom", "mržnju", "ljudi", "i", "kaznu", "Božiju."], "holes": [1, 5], "extras": ["Činjenje", "Božiju."]}, {"tokens": ["Na", "nepravdu", "lijepim", "postupkom", "uzvrati,", "pa", "će", "ti,", "odjednom,", "neprijatelj", "prisni", "prijatelj", "postati."], "holes": [1, 3, 9, 11], "extras": ["odjednom,", "lijepim"]}, {"tokens": ["Na", "nepravdu", "se", "može", "uzvratiti", "istom", "mjerom.", "Onoga", "koji", "oprosti", "i", "izmiri", "se,", "Allah", "će", "nagraditi.", "On,", "međutim,", "ne", "voli", "one", "koji", "nepravdu", "čine."], "holes": [4, 6, 9, 11, 15, 23], "extras": ["međutim,", "može"]}, {"tokens": ["Vjernik", "ne", "vrijeđa,", "ne", "proklinje,", "nije", "bestidan", "i", "besraman."], "holes": [4, 8], "extras": ["bestidan", "Vjernik"]}, {"tokens": ["Moja", "milost", "prethodi", "Mojoj", "srdžbi."], "holes": [1, 2], "extras": ["srdžbi."]}, {"tokens": ["Ti", "sa", "svakim", "lijepo!"], "holes": [2, 3], "extras": []}, {"tokens": ["Oprostiti", "ne", "znači", "i", "zaboraviti."], "holes": [0, 4], "extras": ["znači"]}], "osmijeh-ljubaznost": [{"tokens": ["Bogu", "najdraži", "ljudi", "jesu", "oni", "koji", "najviše", "koriste", "ljudima,", "a", "Bogu", "najdraže", "djelo", "jeste", "radost", "koju", "uneseš", "u", "srce", "vjernika."], "holes": [1, 7, 14, 16, 19], "extras": ["najdraže", "ljudima,"]}, {"tokens": ["Reći", "ću", "ti", "lijepe", "riječi", "Uzvrati", "mi", "isto", "tako", "Tople,", "fine,", "lijepe", "riječi", "Dobro", "je", "da", "čuje", "svako"], "holes": [0, 5, 9, 13, 17], "extras": ["čuje", "fine,"]}, {"tokens": ["I", "zato", "ih", "neprestano,", "Svuda", "vedro", "rasipajmo.", "„što", "si", "lijepa”", "„ljepotom", "zračiš”", "„ljubazna", "si”", "„mnogo", "mi", "značiš”", "„pametan", "si”", "„drug", "si", "pravi”", "„zabavan", "si”"], "holes": [3, 6, 10, 12, 17, 22], "extras": ["lijepa”", "značiš”"]}, {"tokens": ["Što", "se", "divno", "osjećamo", "Kada", "lijepe", "riječi", "znamo", "I", "zato", "ih", "neprestano", "Svuda", "vedro", "rasipajmo."], "holes": [3, 6, 11, 14], "extras": ["lijepe", "divno"]}, {"tokens": ["Reći", "ću", "ti", "lijepe", "riječi", "Uzvrati", "mi", "isto", "tako", "Tople,", "fine,", "lijepe", "riječi", "Dobro", "je", "da", "čuje", "svako", "I", "zato", "ih", "neprestano,", "Svuda", "vedro", "rasipajmo.", "„što", "si", "lijepa”", "„ljepotom", "zračiš”", "„ljubazna", "si”", "„mnogo", "mi", "značiš”", "„pametan", "si”", "„drug", "si", "pravi”", "„zabavan", "si”", "Što", "se", "divno", "osjećamo", "Kada", "lijepe", "riječi", "znamo", "I", "zato", "ih", "neprestano", "Svuda", "vedro", "rasipajmo."], "holes": [0, 5, 9, 13, 17, 24, 27, 28, 29, 30, 34, 35, 40, 45, 49], "extras": ["lijepe", "riječi", "divno", "„mnogo", "pravi”"]}, {"tokens": ["Lijepa", "riječ", "je", "sadaka."], "holes": [0, 3], "extras": ["riječ"]}, {"tokens": ["Branite", "se", "od", "vatre", "makar", "s", "pola", "hurme,", "ako", "ni", "to", "nemate,", "onda", "s", "lijepom", "riječju."], "holes": [3, 7, 14, 15], "extras": ["Branite", "makar"]}, {"tokens": ["Dobročinstvo", "je", "lahka", "stvar:", "veselo", "lice", "i", "blag", "govor."], "holes": [0, 8], "extras": ["lahka", "stvar:"]}, {"tokens": ["Lijepa", "riječ", "i", "gvozdena", "vrata", "otvara."], "holes": [0, 3], "extras": ["otvara.", "riječ"]}, {"tokens": ["Tvoj", "je", "smijeh", "kao", "lijek,", "kao", "krila", "leptira."], "holes": [4, 7], "extras": ["krila", "smijeh"]}], "teznja-za-srecom": [{"tokens": ["Ako", "i", "drugi", "ljudi", "to", "primijete", "i", "shvate,", "možda", "se", "potrude", "učiniti", "isto", "jačati", "svjetlo", "sreće", "oko", "sebe."], "holes": [5, 7, 13, 14, 15], "extras": ["potrude", "učiniti"]}, {"tokens": ["Hvala", "Bogu", "jesam,", "pošteno", "sam", "radio,", "najeo", "se,", "nisam", "nikoga", "uvrijedio", "i", "šta", "mi", "još", "treba."], "holes": [1, 3, 6, 10], "extras": ["Hvala", "jesam,"]}, {"tokens": ["Sreća", "se", "najlakše", "pronalazi", "u", "zajedničkoj", "sreći", "većeg", "broja", "ljudi", "s", "kojima", "nas", "vezuje", "život."], "holes": [2, 3, 5, 14], "extras": ["broja", "ljudi"]}, {"tokens": ["Musliman", "je", "najsretniji", "ako", "je", "zadovoljan", "s", "onim", "što", "mu", "je", "Allah,", "dž.š.,", "odredio", "i", "zahvaljuje", "Uzvišenom", "Allahu", "na", "tome."], "holes": [2, 5, 13, 15, 16], "extras": ["Musliman", "Allahu"]}, {"tokens": ["Pitali", "sreću:", "„Gdje", "prebivaš?”", "„U", "srcima", "zadovoljnih”,", "odgovori", "sreća.", "„Čime", "se", "hraniš?”", "„Snagom", "njihove", "vjere.”"], "holes": [3, 6, 7, 14], "extras": ["sreća.", "sreću:"]}, {"tokens": ["„Kako", "postaješ", "dugovječna?”", "„Pomoću", "lijepog", "planiranja.”", "„Kako", "se", "daš", "pridobiti?”", "„Čvrstom", "vjerom", "duše", "da", "joj", "se", "neće", "desiti", "ništa", "sem", "onoga", "što", "joj", "je", "Allah", "propisao.”"], "holes": [1, 2, 4, 5, 9, 17, 25], "extras": ["„Čvrstom", "„Pomoću"]}, {"tokens": ["„A", "šta", "te", "tjera", "da", "odeš?”", "„Gramzivost", "i", "pohlepa", "nakon", "umjerenosti,", "škrtost", "nakon", "darežljivosti,", "zabrinutost", "nakon", "zadovoljstva,", "sumnja", "nakon", "čvrstog", "vjerovanja.”"], "holes": [6, 10, 13, 14, 16, 20], "extras": ["čvrstog", "pohlepa"]}, {"tokens": ["Pitali", "sreću:", "„Gdje", "prebivaš?”", "„U", "srcima", "zadovoljnih”,", "odgovori", "sreća.", "„Čime", "se", "hraniš?”", "„Snagom", "njihove", "vjere.”", "„Kako", "postaješ", "dugovječna?”", "„Pomoću", "lijepog", "planiranja.”", "„Kako", "se", "daš", "pridobiti?”", "„Čvrstom", "vjerom", "duše", "da", "joj", "se", "neće", "desiti", "ništa", "sem", "onoga", "što", "joj", "je", "Allah", "propisao.”", "„A", "šta", "te", "tjera", "da", "odeš?”", "„Gramzivost", "i", "pohlepa", "nakon", "umjerenosti,", "škrtost", "nakon", "darežljivosti,", "zabrinutost", "nakon", "zadovoljstva,", "sumnja", "nakon", "čvrstog", "vjerovanja.”"], "holes": [5, 6, 12, 14, 17, 20, 27, 39, 40, 47, 49, 51, 52, 54, 58], "extras": ["zabrinutost", "vjerovanja.”", "odgovori", "postaješ", "prebivaš?”"]}, {"tokens": ["Prije", "nego", "što", "počneš", "tražiti", "sreću,", "provjeri,", "možda", "si", "već", "sretan.", "Sreća", "je", "mala,", "obična", "i", "neupadljiva", "i", "mnogi", "je", "ne", "umiju", "vidjeti."], "holes": [4, 6, 10, 14, 16, 22], "extras": ["počneš", "mnogi"]}]}, "7": {"uspjeh": [{"tokens": ["Prednost", "učenjaka", "nad", "pobožnjakom", "je", "kao", "i", "prednost", "punog", "mjeseca", "nad", "ostalim", "zvijezdama."], "holes": [1, 3, 9, 12], "extras": ["Prednost", "ostalim"]}, {"tokens": ["One", "koji", "čine", "dobra", "djela", "čeka", "nagrada,", "i", "više", "od", "toga...!"], "holes": [3, 6], "extras": ["djela", "čeka"]}, {"tokens": ["Ko", "bude", "išao", "putem", "traženja", "znanja,", "Allah", "će", "ga", "uputiti", "na", "jedan", "od", "džennetskih", "puteva."], "holes": [4, 5, 9, 13], "extras": ["puteva.", "Allah"]}, {"tokens": ["Mladiću,", "ja", "ću", "te", "poučiti", "nekoliko", "veoma", "bitnih", "riječi:", "Pazi", "na", "Allaha", "i", "On", "će", "na", "tebe", "paziti,", "pazi", "na", "Allaha", "pa", "ćeš", "Ga", "naći", "uvijek", "u", "svojoj", "blizini", "(kako", "te", "pomaže).", "Ako", "budeš", "od", "koga", "nešto", "tražio,", "traži", "samo", "od", "Allaha,", "a", "ako", "tražiš", "pomoć,", "onda", "je", "samo", "od", "Allaha", "traži."], "holes": [0, 4, 5, 6, 7, 8, 17, 25, 28, 31, 33, 37, 44], "extras": ["Allaha", "pomoć,", "traži", "koga"]}, {"tokens": ["Bože,", "učini", "me", "strpljivim,", "učini", "me", "zahvalnim,", "učini", "me", "u", "mojim", "očima", "malehnim,", "a", "u", "očima", "svijeta", "velikim.", "Bože,", "daj", "mi", "vjerovanje,", "koje", "se", "pokolebati", "ne", "može,", "daj", "mi", "uvjerenje", "iza", "koga", "nema", "nevjerstva", "i", "daj", "mi", "milost", "kojom", "ću", "postići", "slavu", "Tvoje", "počasti", "na", "ovom", "i", "budućem", "svijetu!"], "holes": [3, 6, 12, 16, 21, 24, 29, 33, 37, 40, 43, 47], "extras": ["svijetu!", "velikim.", "kojom", "mojim"]}, {"tokens": ["Znanje", "je", "najveća", "čast."], "holes": [0, 2], "extras": ["čast."]}], "uzori-ideali": [{"tokens": ["Dječice", "moja,", "ono", "što", "ne", "želite", "da", "vam", "drugi", "rade,", "nemojte", "ni", "vi", "drugima."], "holes": [0, 5, 10, 13], "extras": ["drugi", "rade,"]}, {"tokens": ["Vi", "u", "Allahovom", "Poslaniku", "imate", "divan", "uzor", "za", "onoga", "koji", "se", "nada", "Allahovoj", "milosti", "i", "nagradi", "na", "onome", "svijetu,", "i", "koji", "često", "Allaha", "spominje."], "holes": [3, 5, 6, 13, 15, 23], "extras": ["Allahovoj", "Allahovom"]}, {"tokens": ["Dužnost", "muslimana", "jeste", "da", "ukaže", "poštovanje", "onima", "koji", "dolaze", "te", "da", "im", "napravi", "mjesta."], "holes": [0, 5, 8, 13], "extras": ["napravi", "muslimana"]}, {"tokens": ["Dječija", "svijest", "je", "poput", "spužve", "ako", "spužvu", "stavimo", "u", "prljavu", "vodu,", "ona", "će", "je", "upiti,", "a", "ako", "je", "stavimo", "u", "čistu", "vodu,", "opet", "će", "je", "upiti."], "holes": [0, 1, 4, 9, 14, 20, 25], "extras": ["stavimo", "spužvu"]}], "stanje-srca": [{"tokens": ["U", "tijelu", "postoji", "jedan", "komad", "mesa", "koji,", "kada", "je", "dobar,", "dobro", "je", "i", "čitavo", "tijelo,", "a", "kada", "je", "loš,", "loše", "je", "i", "čitavo", "tijelo", "to", "je", "srce."], "holes": [4, 5, 9, 10, 18, 19, 26], "extras": ["jedan", "čitavo"]}, {"tokens": ["Pravi", "vjernici", "su", "samo", "oni", "čija", "se", "srca", "strahom", "ispune", "kad", "se", "Allah", "spomene,", "a", "kad", "im", "se", "riječi", "Njegove", "kazuju,", "vjerovanje", "im", "učvršćuju", "i", "samo", "se", "na", "Gospodara", "svoga", "oslanjaju."], "holes": [1, 8, 13, 18, 21, 23, 28, 30], "extras": ["ispune", "kazuju,"]}, {"tokens": ["Kada", "nešto", "tražite,", "tražite", "to", "dostojanstveno,", "jer", "sve", "se", "događa", "po", "Allahovoj", "odredbi."], "holes": [5, 9, 11, 12], "extras": ["tražite,"]}, {"tokens": ["Najbolje", "što", "je", "dato", "čovjeku", "vjerniku", "je", "lijepa", "narav,", "a", "najgore", "što", "je", "dato", "čovjeku", "je", "loše", "srce", "u", "lijepom", "tijelu."], "holes": [0, 7, 8, 10, 16, 17], "extras": ["vjerniku", "čovjeku"]}, {"tokens": ["Srca", "neprestano", "bivaju", "izlagana", "kušnjama", "kao", "što", "se", "slaže", "hasura,", "stabljika", "po", "stabljika.", "Na", "srcu", "koje", "ih", "upije", "pojavi", "se", "crna", "tačka,", "a", "na", "onom", "koje", "ih", "odbije", "pojavi", "se", "bijela", "tačka."], "holes": [4, 9, 17, 20, 21, 27, 30, 31], "extras": ["izlagana", "bivaju"]}, {"tokens": ["Tako", "nastaju", "dvije", "vrste", "srca", "bijelo", "poput", "mermerne", "stijene,", "kojem", "više", "ne", "mogu", "nauditi", "kušnje", "dok", "je", "nebesa", "i", "Zemlje,", "i", "drugo,", "pepeljastosivo,", "koje", "je", "poput", "izvrnutog", "vrča.", "Ono", "ne", "prihvata", "dobro,", "niti", "odbacuje", "zlo.", "Usvaja", "samo", "ono", "što", "mu", "njegova", "strast", "nalaže."], "holes": [3, 5, 7, 8, 14, 22, 26, 27, 31, 34, 41], "extras": ["odbacuje", "prihvata", "nastaju"]}, {"tokens": ["Najbolje", "što", "je", "dato", "čovjeku", "vjerniku", "je", "lijepa", "narav,", "a", "najgore", "što", "je", "dato", "čovjeku", "je", "loše", "srce", "u", "lijepom", "tijelu.", "Srca", "neprestano", "bivaju", "izlagana", "kušnjama", "kao", "što", "se", "slaže", "hasura,", "stabljika", "po", "stabljika.", "Na", "srcu", "koje", "ih", "upije", "pojavi", "se", "crna", "tačka,", "a", "na", "onom", "koje", "ih", "odbije", "pojavi", "se", "bijela", "tačka.", "Tako", "nastaju", "dvije", "vrste", "srca", "bijelo", "poput", "mermerne", "stijene,", "kojem", "više", "ne", "mogu", "nauditi", "kušnje", "dok", "je", "nebesa", "i", "Zemlje,", "i", "drugo,", "pepeljastosivo,", "koje", "je", "poput", "izvrnutog", "vrča.", "Ono", "ne", "prihvata", "dobro,", "niti", "odbacuje", "zlo.", "Usvaja", "samo", "ono", "što", "mu", "njegova", "strast", "nalaže."], "holes": [8, 16, 25, 30, 41, 51, 60, 61, 75, 79, 80, 84, 87, 94, 95], "extras": ["stabljika", "izlagana", "Najbolje", "odbacuje", "prihvata"]}, {"tokens": ["Srce", "ima", "vrela", "dva:", "veselja", "i", "kahara.", "Pa", "kad", "jedno", "provrije", "drugog", "ko", "da", "i", "nije."], "holes": [0, 2, 4, 6], "extras": ["drugog", "jedno"]}, {"tokens": ["Ispod", "vrela", "šerbeta", "nađem", "gorkog", "lezzeta", "a", "vrelo", "od", "čemera", "sva", "veselja", "otjera."], "holes": [2, 5, 9, 11], "extras": ["gorkog", "otjera."]}, {"tokens": ["Kako", "da", "ne", "plačem", "ja,", "zbog", "svojih", "halova.", "Kako", "plakat,", "zuhdijo,", "u", "nimetu", "bezbrojnom?!"], "holes": [7, 10, 12, 13], "extras": ["plačem", "plakat,"]}, {"tokens": ["Čim", "se", "lice", "nasmije", "u", "zelenog", "sufije,", "o", "kaburu", "se", "javi", "mis’o", "koje", "pomavi."], "holes": [3, 5, 8, 13], "extras": ["sufije,", "javi"]}, {"tokens": ["Allah,", "Allah,", "ja", "Allah,", "Tvoje", "tajne", "ko", "da", "zna?", "Allah,", "Allah,", "ja", "Allah,", "kod", "Tebe", "je", "svaki", "kraj."], "holes": [5, 8, 17], "extras": ["Allah,", "svaki"]}, {"tokens": ["Srce", "ima", "vrela", "dva:", "veselja", "i", "kahara.", "Pa", "kad", "jedno", "provrije", "drugog", "ko", "da", "i", "nije.", "Allah,", "Allah,", "ja", "Allah,", "Tvoje", "tajne", "ko", "da", "zna?", "Allah,", "Allah,", "ja", "Allah,", "kod", "Tebe", "je", "svaki", "kraj.", "Ispod", "vrela", "šerbeta", "nađem", "gorkog", "lezzeta", "a", "vrelo", "od", "čemera", "sva", "veselja", "otjera.", "Allah,", "Allah,", "ja", "Allah,", "Tvoje", "tajne", "ko", "da", "zna?", "Allah,", "Allah,", "ja", "Allah,", "kod", "Tebe", "je", "svaki", "kraj.", "Kako", "da", "ne", "plačem", "ja,", "zbog", "svojih", "halova.", "Kako", "plakat,", "zuhdijo,", "u", "nimetu", "bezbrojnom?!", "Allah,", "Allah,", "ja", "Allah,", "Tvoje", "tajne", "ko", "da", "zna?", "Allah,", "Allah,", "ja", "Allah,", "kod", "Tebe", "je", "svaki", "kraj.", "Čim", "se", "lice", "nasmije", "u", "zelenog", "sufije,", "o", "kaburu", "se", "javi", "mis’o", "koje", "pomavi.", "Allah,", "Allah,", "ja", "Allah,", "Tvoje", "tajne", "ko", "da", "zna?", "Allah,", "Allah,", "ja", "Allah,", "kod", "Tebe", "je", "svaki", "kraj."], "holes": [6, 36, 39, 43, 46, 72, 75, 77, 78, 99, 100, 102, 103, 105, 110], "extras": ["veselja", "drugog", "gorkog", "plačem", "plakat,"]}], "pomozimo-potrebne": [{"tokens": ["Jedni", "drugima", "pomažite", "u", "dobročinstvu", "i", "čestitosti,", "a", "ne", "sudjelujte", "u", "grijehu", "i", "neprijateljstvu."], "holes": [4, 6, 9, 13], "extras": ["pomažite", "drugima"]}, {"tokens": ["Allahov", "Poslanik,", "a.s.,", "je", "rekao", "da", "će", "post", "muslimana", "i", "muslimanke", "biti", "primljen", "tek", "onda", "kada", "izdvoje", "sadekatu-l-fitr", "ako", "su", "u", "mogućnosti."], "holes": [1, 7, 8, 10, 17, 21], "extras": ["primljen", "Allahov"]}, {"tokens": ["O", "čovječe,", "dijeli", "drugima,", "Ja", "ću", "tebi", "udijeliti!"], "holes": [2, 7], "extras": ["čovječe,", "drugima,"]}, {"tokens": ["Najbolja", "je", "sadaka", "gladnog", "nahraniti."], "holes": [3, 4], "extras": ["Najbolja", "sadaka"]}, {"tokens": ["Sadaka", "povećava", "imetak,", "pa", "dijelite", "sadaku", "da", "bi", "vam", "se", "Allah", "smilovao."], "holes": [1, 11], "extras": ["dijelite", "imetak,"]}, {"tokens": ["Sklanjaj", "sa", "puta", "ono", "što", "svijetu", "smeta,", "to", "će", "ti", "se", "ubrojiti", "u", "sadaku."], "holes": [0, 5, 11, 13], "extras": ["smeta,", "puta"]}, {"tokens": ["I", "lijepa", "riječ", "je", "sadaka.", "I", "nekome", "put", "pokazati", "je", "sadaka."], "holes": [2, 8], "extras": ["lijepa", "nekome"]}, {"tokens": ["O", "vjernici,", "udjeljujte", "od", "lijepih", "stvari", "koje", "stječete", "i", "od", "onoga", "što", "vam", "Mi", "iz", "zemlje", "dajemo,", "ne", "izdvajajte", "ono", "što", "ne", "vrijedi", "da", "biste", "to", "udijelili", "kada", "ni", "vi", "sami", "ne", "biste", "to", "primili,", "osim", "zatvorenih", "očiju.", "I", "znajte", "da", "Allah", "nije", "ni", "o", "kome", "ovisan", "i", "da", "je", "hvale", "dostojan."], "holes": [1, 2, 4, 7, 15, 18, 22, 26, 34, 36, 41, 46, 51], "extras": ["dajemo,", "stvari", "znajte", "biste"]}], "kuran-i-ljudska-prava": [{"tokens": ["Ako", "neko", "ubije", "nekoga", "koji", "nije", "ubio", "nikoga", "ili", "onoga", "koji", "na", "Zemlji", "nered", "ne", "čini", "kao", "da", "je", "sve", "ljude", "poubijao;", "a", "ako", "neko", "bude", "uzrok", "da", "se", "nečiji", "život", "sačuva", "kao", "da", "je", "svim", "ljudima", "život", "sačuvao."], "holes": [3, 7, 12, 15, 21, 26, 29, 31, 36, 38], "extras": ["ljude", "nered", "ubije"]}, {"tokens": ["Nema", "prednosti", "Arap", "nad", "nearapom", "niti", "nearap", "nad", "Arapom,", "niti", "bijeli", "nad", "crnim", "niti", "crni", "nad", "bijelim,", "osim", "po", "bogobojaznosti."], "holes": [1, 4, 10, 16, 19], "extras": ["Arapom,", "nearap"]}, {"tokens": ["U", "vjeri", "nema", "prisiljavanja..."], "holes": [1, 3], "extras": ["nema"]}, {"tokens": ["Vama", "vaša", "vjera,", "a", "meni", "moja!"], "holes": [2, 5], "extras": ["vaša"]}, {"tokens": ["Allah", "vam", "zapovijeda", "da", "odgovorne", "službe", "onima", "koji", "su", "ih", "dostojni", "povjeravate", "i", "kada", "ljudima", "sudite", "da", "pravično", "sudite.", "Uistinu", "je", "divan", "Allahov", "savjet!", "A", "Allah", "doista", "sve", "čuje", "i", "vidi."], "holes": [2, 4, 11, 14, 17, 19, 22, 26], "extras": ["dostojni", "savjet!"]}, {"tokens": ["A", "ako", "se", "u", "nečemu", "ne", "slažete,", "obratite", "se", "Allahu", "i", "Poslaniku,", "ako", "vjerujete", "u", "Allaha", "i", "u", "onaj", "svijet;", "to", "vam", "je", "bolje", "i", "za", "vas", "rješenje", "ljepše."], "holes": [4, 6, 7, 11, 13, 19, 27], "extras": ["Allaha", "Allahu"]}, {"tokens": ["O", "vjernici,", "neka", "se", "muškarci", "jedni", "drugima", "ne", "rugaju,...", "a", "ni", "žene", "drugim", "ženama...", "I", "ne", "kudite", "jedni", "druge", "i", "ne", "zovite", "jedni", "druge", "ružnim", "nadimcima!", "klonite", "se", "mnogih", "sumnjičenja...", "i", "ne", "uhodite", "jedni", "druge", "i", "ne", "ogovarajte", "jedni", "druge!"], "holes": [1, 4, 6, 12, 16, 21, 25, 29, 32, 37], "extras": ["klonite", "mnogih", "rugaju,..."]}, {"tokens": ["...a", "u", "imecima", "njihovim", "bio", "je", "udio", "i", "za", "onoga", "koji", "prosi", "i", "za", "onoga", "koji", "ne", "prosi."], "holes": [2, 6, 11, 17], "extras": []}, {"tokens": ["...i", "podajte", "na", "dan", "žetve", "i", "berbe", "ono", "na", "šta", "drugi", "pravo", "imaju,", "i", "ne", "rasipajte,", "jer", "On", "ne", "voli", "rasipnike."], "holes": [1, 4, 6, 10, 15, 20], "extras": ["imaju,", "pravo"]}, {"tokens": ["Ne", "ubijajte", "djecu", "svoju", "od", "straha", "od", "neimaštine,", "i", "njih", "i", "vas", "Mi", "hranimo,", "jer", "je", "ubijati", "njih", "doista", "veliki", "grijeh."], "holes": [1, 5, 7, 13, 16, 20], "extras": ["doista", "veliki"]}]}};
+const FILL_SPECS={"6": {"potrebe": [{"tokens": ["Djela", "se", "prosuđuju", "prema", "namjeri", "(nijjetu)", "i", "svako", "će", "imati", "ono", "što", "je", "naumio."], "holes": [2, 4, 5, 13], "extras": ["Djela", "imati"]}, {"tokens": ["Allahu", "moj,", "Tvojoj", "milosti", "se", "nadam", "i", "ne", "prepuštaj", "me", "samoj", "sebi", "ni", "koliko", "je", "treptaj", "oka.", "Popravi", "svako", "moje", "stanje,", "nema", "Boga", "osim", "tebe."], "holes": [0, 3, 8, 15, 17, 20], "extras": ["Tvojoj", "nadam"]}, {"tokens": ["Bože", "otvori", "mi", "vrata", "Svoje", "milosti", "i", "olakšaj", "mi", "vrata", "Tvoje", "opskrbe."], "holes": [5, 11], "extras": ["olakšaj", "otvori"]}], "ljutnja": [{"tokens": ["Kada", "se", "naljutiš,", "ako", "si", "stajao", "sjedi,", "ako", "si", "sjedio,", "onda", "se", "nasloni,", "a", "ako", "si", "naslonjen,", "onda", "lezi."], "holes": [2, 5, 9, 12, 16], "extras": ["sjedi,", "lezi."]}, {"tokens": ["Čovječe,", "sjeti", "se", "mene", "kada", "si", "ljut,", "Ja", "ću", "se", "tebe", "sjetiti", "u", "Svojoj", "ljutnji", "i", "neću", "te", "kazniti", "s", "onima", "koje", "budem", "kaznio."], "holes": [0, 6, 11, 14, 18, 23], "extras": ["neću", "budem"]}, {"tokens": ["Allahu", "moj,", "Gospodaru", "vjerovjesnika", "Muhammeda,", "oprosti", "mi", "grijehe,", "odagnaj", "moju", "ljutnju", "i", "zaštiti", "me", "od", "kušnji", "koje", "vode", "zabludi."], "holes": [3, 5, 7, 12, 18], "extras": ["ljutnju", "odagnaj"]}, {"tokens": ["Ko", "kontrolira", "ljutnju,", "Allah", "će", "od", "njega", "otkloniti", "kaznu."], "holes": [1, 7], "extras": ["ljutnju,", "Allah"]}, {"tokens": ["Kada", "neko", "od", "vas", "osjeti", "ljutnju,", "neka", "uzme", "abdest", "jer", "je", "ljutnja", "od", "vatre."], "holes": [4, 5, 8, 11], "extras": ["vatre.", "neka"]}, {"tokens": ["Kada", "se", "dvojica", "počnu", "vrijeđati,", "grijeh", "se", "piše", "onome", "ko", "je", "započeo", "sve", "dok", "povrijeđeni", "ne", "pređe", "granicu."], "holes": [2, 4, 11, 14, 17], "extras": ["grijeh", "počnu"]}, {"tokens": ["Zavađeni", "su", "kao", "dva", "šejtana", "koja", "se", "nadmeću."], "holes": [0, 7], "extras": ["šejtana", "dva"]}, {"tokens": ["Ko", "zaustavi", "ljutnju", "koju", "bi", "mogao", "provesti,", "Allah", "će", "mu", "srce", "na", "Kijametskom", "danu", "ispuniti", "sigurnošću", "i", "vjerom."], "holes": [1, 6, 12, 14, 15], "extras": ["ljutnju", "vjerom."]}], "nepravda-pravda": [{"tokens": ["Činjenje", "nepravde", "povlači", "za", "sobom", "mržnju", "ljudi", "i", "kaznu", "Božiju."], "holes": [1, 5], "extras": ["Činjenje", "Božiju."]}, {"tokens": ["Na", "nepravdu", "lijepim", "postupkom", "uzvrati,", "pa", "će", "ti,", "odjednom,", "neprijatelj", "prisni", "prijatelj", "postati."], "holes": [1, 3, 9, 11], "extras": ["odjednom,", "lijepim"]}, {"tokens": ["Na", "nepravdu", "se", "može", "uzvratiti", "istom", "mjerom.", "Onoga", "koji", "oprosti", "i", "izmiri", "se,", "Allah", "će", "nagraditi.", "On,", "međutim,", "ne", "voli", "one", "koji", "nepravdu", "čine."], "holes": [4, 6, 9, 11, 15, 23], "extras": ["međutim,", "može"]}, {"tokens": ["Vjernik", "ne", "vrijeđa,", "ne", "proklinje,", "nije", "bestidan", "i", "besraman."], "holes": [4, 8], "extras": ["bestidan", "Vjernik"]}, {"tokens": ["Moja", "milost", "prethodi", "Mojoj", "srdžbi."], "holes": [1, 2], "extras": ["srdžbi."]}, {"tokens": ["Ti", "sa", "svakim", "lijepo!"], "holes": [2, 3], "extras": []}, {"tokens": ["Oprostiti", "ne", "znači", "i", "zaboraviti."], "holes": [0, 4], "extras": ["znači"]}], "osmijeh-ljubaznost": [{"tokens": ["Bogu", "najdraži", "ljudi", "jesu", "oni", "koji", "najviše", "koriste", "ljudima,", "a", "Bogu", "najdraže", "djelo", "jeste", "radost", "koju", "uneseš", "u", "srce", "vjernika."], "holes": [1, 7, 14, 16, 19], "extras": ["najdraže", "ljudima,"]}, {"tokens": ["Reći", "ću", "ti", "lijepe", "riječi", "Uzvrati", "mi", "isto", "tako", "Tople,", "fine,", "lijepe", "riječi", "Dobro", "je", "da", "čuje", "svako"], "holes": [0, 5, 9, 13, 17], "extras": ["čuje", "fine,"]}, {"tokens": ["I", "zato", "ih", "neprestano,", "Svuda", "vedro", "rasipajmo.", "„što", "si", "lijepa”", "„ljepotom", "zračiš”", "„ljubazna", "si”", "„mnogo", "mi", "značiš”", "„pametan", "si”", "„drug", "si", "pravi”", "„zabavan", "si”"], "holes": [3, 6, 10, 12, 17, 22], "extras": ["lijepa”", "značiš”"]}, {"tokens": ["Što", "se", "divno", "osjećamo", "Kada", "lijepe", "riječi", "znamo", "I", "zato", "ih", "neprestano", "Svuda", "vedro", "rasipajmo."], "holes": [3, 6, 11, 14], "extras": ["lijepe", "divno"]}, {"tokens": ["Reći", "ću", "ti", "lijepe", "riječi", "Uzvrati", "mi", "isto", "tako", "Tople,", "fine,", "lijepe", "riječi", "Dobro", "je", "da", "čuje", "svako", "I", "zato", "ih", "neprestano,", "Svuda", "vedro", "rasipajmo.", "„što", "si", "lijepa”", "„ljepotom", "zračiš”", "„ljubazna", "si”", "„mnogo", "mi", "značiš”", "„pametan", "si”", "„drug", "si", "pravi”", "„zabavan", "si”", "Što", "se", "divno", "osjećamo", "Kada", "lijepe", "riječi", "znamo", "I", "zato", "ih", "neprestano", "Svuda", "vedro", "rasipajmo."], "holes": [0, 5, 9, 13, 17, 24, 27, 28, 29, 30, 34, 35, 40, 45, 49], "extras": ["lijepe", "riječi", "divno", "„mnogo", "pravi”"]}, {"tokens": ["Lijepa", "riječ", "je", "sadaka."], "holes": [0, 3], "extras": ["riječ"]}, {"tokens": ["Branite", "se", "od", "vatre", "makar", "s", "pola", "hurme,", "ako", "ni", "to", "nemate,", "onda", "s", "lijepom", "riječju."], "holes": [3, 7, 14, 15], "extras": ["Branite", "makar"]}, {"tokens": ["Dobročinstvo", "je", "lahka", "stvar:", "veselo", "lice", "i", "blag", "govor."], "holes": [0, 8], "extras": ["lahka", "stvar:"]}, {"tokens": ["Lijepa", "riječ", "i", "gvozdena", "vrata", "otvara."], "holes": [0, 3], "extras": ["otvara.", "riječ"]}, {"tokens": ["Tvoj", "je", "smijeh", "kao", "lijek,", "kao", "krila", "leptira."], "holes": [4, 7], "extras": ["krila", "smijeh"]}], "teznja-za-srecom": [{"tokens": ["Ako", "i", "drugi", "ljudi", "to", "primijete", "i", "shvate,", "možda", "se", "potrude", "učiniti", "isto", "jačati", "svjetlo", "sreće", "oko", "sebe."], "holes": [5, 7, 13, 14, 15], "extras": ["potrude", "učiniti"]}, {"tokens": ["Hvala", "Bogu", "jesam,", "pošteno", "sam", "radio,", "najeo", "se,", "nisam", "nikoga", "uvrijedio", "i", "šta", "mi", "još", "treba."], "holes": [1, 3, 6, 10], "extras": ["Hvala", "jesam,"]}, {"tokens": ["Sreća", "se", "najlakše", "pronalazi", "u", "zajedničkoj", "sreći", "većeg", "broja", "ljudi", "s", "kojima", "nas", "vezuje", "život."], "holes": [2, 3, 5, 14], "extras": ["broja", "ljudi"]}, {"tokens": ["Musliman", "je", "najsretniji", "ako", "je", "zadovoljan", "s", "onim", "što", "mu", "je", "Allah,", "dž.š.,", "odredio", "i", "zahvaljuje", "Uzvišenom", "Allahu", "na", "tome."], "holes": [2, 5, 13, 15, 16], "extras": ["Musliman", "Allahu"]}, {"tokens": ["Pitali", "sreću:", "„Gdje", "prebivaš?”", "„U", "srcima", "zadovoljnih”,", "odgovori", "sreća.", "„Čime", "se", "hraniš?”", "„Snagom", "njihove", "vjere.”"], "holes": [3, 6, 7, 14], "extras": ["sreća.", "sreću:"]}, {"tokens": ["„Kako", "postaješ", "dugovječna?”", "„Pomoću", "lijepog", "planiranja.”", "„Kako", "se", "daš", "pridobiti?”", "„Čvrstom", "vjerom", "duše", "da", "joj", "se", "neće", "desiti", "ništa", "sem", "onoga", "što", "joj", "je", "Allah", "propisao.”"], "holes": [1, 2, 4, 5, 9, 17, 25], "extras": ["„Čvrstom", "„Pomoću"]}, {"tokens": ["„A", "šta", "te", "tjera", "da", "odeš?”", "„Gramzivost", "i", "pohlepa", "nakon", "umjerenosti,", "škrtost", "nakon", "darežljivosti,", "zabrinutost", "nakon", "zadovoljstva,", "sumnja", "nakon", "čvrstog", "vjerovanja.”"], "holes": [6, 10, 13, 14, 16, 20], "extras": ["čvrstog", "pohlepa"]}, {"tokens": ["Pitali", "sreću:", "„Gdje", "prebivaš?”", "„U", "srcima", "zadovoljnih”,", "odgovori", "sreća.", "„Čime", "se", "hraniš?”", "„Snagom", "njihove", "vjere.”", "„Kako", "postaješ", "dugovječna?”", "„Pomoću", "lijepog", "planiranja.”", "„Kako", "se", "daš", "pridobiti?”", "„Čvrstom", "vjerom", "duše", "da", "joj", "se", "neće", "desiti", "ništa", "sem", "onoga", "što", "joj", "je", "Allah", "propisao.”", "„A", "šta", "te", "tjera", "da", "odeš?”", "„Gramzivost", "i", "pohlepa", "nakon", "umjerenosti,", "škrtost", "nakon", "darežljivosti,", "zabrinutost", "nakon", "zadovoljstva,", "sumnja", "nakon", "čvrstog", "vjerovanja.”"], "holes": [5, 6, 12, 14, 17, 20, 27, 39, 40, 47, 49, 51, 52, 54, 58], "extras": ["zabrinutost", "vjerovanja.”", "odgovori", "postaješ", "prebivaš?”"]}, {"tokens": ["Prije", "nego", "što", "počneš", "tražiti", "sreću,", "provjeri,", "možda", "si", "već", "sretan.", "Sreća", "je", "mala,", "obična", "i", "neupadljiva", "i", "mnogi", "je", "ne", "umiju", "vidjeti."], "holes": [4, 6, 10, 14, 16, 22], "extras": ["počneš", "mnogi"]}], "strpljivost-kao-vrlina": [{"tokens": ["Mi", "ćemo", "vas", "dovoditi", "u", "iskušenje", "malo", "sa", "strahom", "i", "gladovanjem", "i", "time", "što", "ćete", "gubiti", "imanje,", "i", "živote,", "i", "ljetine.", "A", "ti", "obraduj", "izdržljive."], "holes": [5, 8, 10, 16, 18, 20, 24], "extras": ["obraduj", "gubiti"]}, {"tokens": ["Mene", "je", "nevolja", "snašla,", "a", "Ti", "si", "od", "milostivih", "Najmilostiviji!"], "holes": [2, 8, 9], "extras": ["snašla,"]}, {"tokens": ["Oni", "koji", "su", "izdržljivi", "u", "neimaštini,", "i", "u", "bolesti,", "i", "u", "boju", "ljutom.", "Oni", "su", "iskreni", "vjernici,", "i", "oni", "se", "Allaha", "boje", "i", "ružnih", "postupaka", "klone."], "holes": [3, 5, 8, 11, 15, 16, 21, 24, 25], "extras": ["Allaha", "ljutom.", "ružnih"]}, {"tokens": ["I", "slušat", "ćete", "doista", "mnoge", "uvrede", "od", "onih", "kojima", "je", "dana", "knjiga", "prije", "vas,", "a", "i", "od", "mnogobožaca.", "I", "ako", "budete", "izdržali", "i", "Allaha", "se", "bojali,", "pa", "tako", "trebaju", "postupiti", "oni", "koji", "su", "jakom", "voljom", "obdareni."], "holes": [5, 11, 17, 21, 25, 33, 34, 35], "extras": ["Allaha", "budete"]}, {"tokens": ["A", "ti", "obraduj", "izdržljive,", "one", "koji,", "kad", "ih", "kakva", "nevolja", "zadesi,", "samo", "kažu:", "Mi", "smo", "Allahovi", "i", "mi", "ćemo", "se", "Njemu", "vratiti,", "Njih", "čeka", "oprost", "od", "Gospodara", "njihova", "i", "milost,", "oni", "su", "na", "Pravome", "putu."], "holes": [3, 9, 15, 20, 21, 24, 29, 33, 34], "extras": ["njihova", "obraduj", "zadesi,"]}, {"tokens": ["Budite", "strpljivi,", "zaista", "je", "Allah", "sa", "strpljivima."], "holes": [1, 6], "extras": ["Budite", "zaista"]}, {"tokens": ["Kada", "bi", "čovjek", "bio", "strpljiv,", "postao", "bi", "plemenit,", "a", "Allah", "voli", "strpljive."], "holes": [4, 7, 10], "extras": ["strpljive.", "Allah"]}, {"tokens": ["Kada", "Allah", "zavoli", "Svoga", "roba,", "On", "mu", "dadne", "neku", "kušnju", "da", "bi", "iskušao", "njegovu", "pokornost", "i", "pobožnost."], "holes": [2, 9, 14, 16], "extras": ["iskušao", "Allah"]}, {"tokens": ["Sabur", "je", "moja", "odjeća", "i", "moja", "vrlina."], "holes": [0, 3, 6], "extras": []}, {"tokens": ["Nikome", "nije", "dat", "veći", "i", "bolji", "dar", "od", "sabura."], "holes": [3, 5, 6, 8], "extras": ["Nikome", "dat"]}, {"tokens": ["Iščekivanje", "radosti", "nakon", "žalosti", "sa", "strpljivošću", "jeste", "ibadet."], "holes": [0, 1, 3, 5, 7], "extras": ["jeste", "nakon"]}, {"tokens": ["Trebaš", "biti", "strpljiv", "kada", "nešto", "želiš,", "Jer", "ćeš", "nakon", "toga", "ti", "da", "se", "veseliš.", "Kada", "budeš", "pozvan", "tek", "tada", "ulazi,", "Znaj", "da", "Allah", "dragi", "svaki", "korak", "pazi."], "holes": [2, 5, 13, 16, 19, 25, 26], "extras": ["Trebaš", "Allah"]}]}, "7": {"uspjeh": [{"tokens": ["Prednost", "učenjaka", "nad", "pobožnjakom", "je", "kao", "i", "prednost", "punog", "mjeseca", "nad", "ostalim", "zvijezdama."], "holes": [1, 3, 9, 12], "extras": ["Prednost", "ostalim"]}, {"tokens": ["One", "koji", "čine", "dobra", "djela", "čeka", "nagrada,", "i", "više", "od", "toga...!"], "holes": [3, 6], "extras": ["djela", "čeka"]}, {"tokens": ["Ko", "bude", "išao", "putem", "traženja", "znanja,", "Allah", "će", "ga", "uputiti", "na", "jedan", "od", "džennetskih", "puteva."], "holes": [4, 5, 9, 13], "extras": ["puteva.", "Allah"]}, {"tokens": ["Mladiću,", "ja", "ću", "te", "poučiti", "nekoliko", "veoma", "bitnih", "riječi:", "Pazi", "na", "Allaha", "i", "On", "će", "na", "tebe", "paziti,", "pazi", "na", "Allaha", "pa", "ćeš", "Ga", "naći", "uvijek", "u", "svojoj", "blizini", "(kako", "te", "pomaže).", "Ako", "budeš", "od", "koga", "nešto", "tražio,", "traži", "samo", "od", "Allaha,", "a", "ako", "tražiš", "pomoć,", "onda", "je", "samo", "od", "Allaha", "traži."], "holes": [0, 4, 5, 6, 7, 8, 17, 25, 28, 31, 33, 37, 44], "extras": ["Allaha", "pomoć,", "traži", "koga"]}, {"tokens": ["Bože,", "učini", "me", "strpljivim,", "učini", "me", "zahvalnim,", "učini", "me", "u", "mojim", "očima", "malehnim,", "a", "u", "očima", "svijeta", "velikim.", "Bože,", "daj", "mi", "vjerovanje,", "koje", "se", "pokolebati", "ne", "može,", "daj", "mi", "uvjerenje", "iza", "koga", "nema", "nevjerstva", "i", "daj", "mi", "milost", "kojom", "ću", "postići", "slavu", "Tvoje", "počasti", "na", "ovom", "i", "budućem", "svijetu!"], "holes": [3, 6, 12, 16, 21, 24, 29, 33, 37, 40, 43, 47], "extras": ["svijetu!", "velikim.", "kojom", "mojim"]}, {"tokens": ["Znanje", "je", "najveća", "čast."], "holes": [0, 2], "extras": ["čast."]}], "uzori-ideali": [{"tokens": ["Dječice", "moja,", "ono", "što", "ne", "želite", "da", "vam", "drugi", "rade,", "nemojte", "ni", "vi", "drugima."], "holes": [0, 5, 10, 13], "extras": ["drugi", "rade,"]}, {"tokens": ["Vi", "u", "Allahovom", "Poslaniku", "imate", "divan", "uzor", "za", "onoga", "koji", "se", "nada", "Allahovoj", "milosti", "i", "nagradi", "na", "onome", "svijetu,", "i", "koji", "često", "Allaha", "spominje."], "holes": [3, 5, 6, 13, 15, 23], "extras": ["Allahovoj", "Allahovom"]}, {"tokens": ["Dužnost", "muslimana", "jeste", "da", "ukaže", "poštovanje", "onima", "koji", "dolaze", "te", "da", "im", "napravi", "mjesta."], "holes": [0, 5, 8, 13], "extras": ["napravi", "muslimana"]}, {"tokens": ["Dječija", "svijest", "je", "poput", "spužve", "ako", "spužvu", "stavimo", "u", "prljavu", "vodu,", "ona", "će", "je", "upiti,", "a", "ako", "je", "stavimo", "u", "čistu", "vodu,", "opet", "će", "je", "upiti."], "holes": [0, 1, 4, 9, 14, 20, 25], "extras": ["stavimo", "spužvu"]}], "stanje-srca": [{"tokens": ["U", "tijelu", "postoji", "jedan", "komad", "mesa", "koji,", "kada", "je", "dobar,", "dobro", "je", "i", "čitavo", "tijelo,", "a", "kada", "je", "loš,", "loše", "je", "i", "čitavo", "tijelo", "to", "je", "srce."], "holes": [4, 5, 9, 10, 18, 19, 26], "extras": ["jedan", "čitavo"]}, {"tokens": ["Pravi", "vjernici", "su", "samo", "oni", "čija", "se", "srca", "strahom", "ispune", "kad", "se", "Allah", "spomene,", "a", "kad", "im", "se", "riječi", "Njegove", "kazuju,", "vjerovanje", "im", "učvršćuju", "i", "samo", "se", "na", "Gospodara", "svoga", "oslanjaju."], "holes": [1, 8, 13, 18, 21, 23, 28, 30], "extras": ["ispune", "kazuju,"]}, {"tokens": ["Kada", "nešto", "tražite,", "tražite", "to", "dostojanstveno,", "jer", "sve", "se", "događa", "po", "Allahovoj", "odredbi."], "holes": [5, 9, 11, 12], "extras": ["tražite,"]}, {"tokens": ["Najbolje", "što", "je", "dato", "čovjeku", "vjerniku", "je", "lijepa", "narav,", "a", "najgore", "što", "je", "dato", "čovjeku", "je", "loše", "srce", "u", "lijepom", "tijelu."], "holes": [0, 7, 8, 10, 16, 17], "extras": ["vjerniku", "čovjeku"]}, {"tokens": ["Srca", "neprestano", "bivaju", "izlagana", "kušnjama", "kao", "što", "se", "slaže", "hasura,", "stabljika", "po", "stabljika.", "Na", "srcu", "koje", "ih", "upije", "pojavi", "se", "crna", "tačka,", "a", "na", "onom", "koje", "ih", "odbije", "pojavi", "se", "bijela", "tačka."], "holes": [4, 9, 17, 20, 21, 27, 30, 31], "extras": ["izlagana", "bivaju"]}, {"tokens": ["Tako", "nastaju", "dvije", "vrste", "srca", "bijelo", "poput", "mermerne", "stijene,", "kojem", "više", "ne", "mogu", "nauditi", "kušnje", "dok", "je", "nebesa", "i", "Zemlje,", "i", "drugo,", "pepeljastosivo,", "koje", "je", "poput", "izvrnutog", "vrča.", "Ono", "ne", "prihvata", "dobro,", "niti", "odbacuje", "zlo.", "Usvaja", "samo", "ono", "što", "mu", "njegova", "strast", "nalaže."], "holes": [3, 5, 7, 8, 14, 22, 26, 27, 31, 34, 41], "extras": ["odbacuje", "prihvata", "nastaju"]}, {"tokens": ["Najbolje", "što", "je", "dato", "čovjeku", "vjerniku", "je", "lijepa", "narav,", "a", "najgore", "što", "je", "dato", "čovjeku", "je", "loše", "srce", "u", "lijepom", "tijelu.", "Srca", "neprestano", "bivaju", "izlagana", "kušnjama", "kao", "što", "se", "slaže", "hasura,", "stabljika", "po", "stabljika.", "Na", "srcu", "koje", "ih", "upije", "pojavi", "se", "crna", "tačka,", "a", "na", "onom", "koje", "ih", "odbije", "pojavi", "se", "bijela", "tačka.", "Tako", "nastaju", "dvije", "vrste", "srca", "bijelo", "poput", "mermerne", "stijene,", "kojem", "više", "ne", "mogu", "nauditi", "kušnje", "dok", "je", "nebesa", "i", "Zemlje,", "i", "drugo,", "pepeljastosivo,", "koje", "je", "poput", "izvrnutog", "vrča.", "Ono", "ne", "prihvata", "dobro,", "niti", "odbacuje", "zlo.", "Usvaja", "samo", "ono", "što", "mu", "njegova", "strast", "nalaže."], "holes": [8, 16, 25, 30, 41, 51, 60, 61, 75, 79, 80, 84, 87, 94, 95], "extras": ["stabljika", "izlagana", "Najbolje", "odbacuje", "prihvata"]}, {"tokens": ["Srce", "ima", "vrela", "dva:", "veselja", "i", "kahara.", "Pa", "kad", "jedno", "provrije", "drugog", "ko", "da", "i", "nije."], "holes": [0, 2, 4, 6], "extras": ["drugog", "jedno"]}, {"tokens": ["Ispod", "vrela", "šerbeta", "nađem", "gorkog", "lezzeta", "a", "vrelo", "od", "čemera", "sva", "veselja", "otjera."], "holes": [2, 5, 9, 11], "extras": ["gorkog", "otjera."]}, {"tokens": ["Kako", "da", "ne", "plačem", "ja,", "zbog", "svojih", "halova.", "Kako", "plakat,", "zuhdijo,", "u", "nimetu", "bezbrojnom?!"], "holes": [7, 10, 12, 13], "extras": ["plačem", "plakat,"]}, {"tokens": ["Čim", "se", "lice", "nasmije", "u", "zelenog", "sufije,", "o", "kaburu", "se", "javi", "mis’o", "koje", "pomavi."], "holes": [3, 5, 8, 13], "extras": ["sufije,", "javi"]}, {"tokens": ["Allah,", "Allah,", "ja", "Allah,", "Tvoje", "tajne", "ko", "da", "zna?", "Allah,", "Allah,", "ja", "Allah,", "kod", "Tebe", "je", "svaki", "kraj."], "holes": [5, 8, 17], "extras": ["Allah,", "svaki"]}, {"tokens": ["Srce", "ima", "vrela", "dva:", "veselja", "i", "kahara.", "Pa", "kad", "jedno", "provrije", "drugog", "ko", "da", "i", "nije.", "Allah,", "Allah,", "ja", "Allah,", "Tvoje", "tajne", "ko", "da", "zna?", "Allah,", "Allah,", "ja", "Allah,", "kod", "Tebe", "je", "svaki", "kraj.", "Ispod", "vrela", "šerbeta", "nađem", "gorkog", "lezzeta", "a", "vrelo", "od", "čemera", "sva", "veselja", "otjera.", "Allah,", "Allah,", "ja", "Allah,", "Tvoje", "tajne", "ko", "da", "zna?", "Allah,", "Allah,", "ja", "Allah,", "kod", "Tebe", "je", "svaki", "kraj.", "Kako", "da", "ne", "plačem", "ja,", "zbog", "svojih", "halova.", "Kako", "plakat,", "zuhdijo,", "u", "nimetu", "bezbrojnom?!", "Allah,", "Allah,", "ja", "Allah,", "Tvoje", "tajne", "ko", "da", "zna?", "Allah,", "Allah,", "ja", "Allah,", "kod", "Tebe", "je", "svaki", "kraj.", "Čim", "se", "lice", "nasmije", "u", "zelenog", "sufije,", "o", "kaburu", "se", "javi", "mis’o", "koje", "pomavi.", "Allah,", "Allah,", "ja", "Allah,", "Tvoje", "tajne", "ko", "da", "zna?", "Allah,", "Allah,", "ja", "Allah,", "kod", "Tebe", "je", "svaki", "kraj."], "holes": [6, 36, 39, 43, 46, 72, 75, 77, 78, 99, 100, 102, 103, 105, 110], "extras": ["veselja", "drugog", "gorkog", "plačem", "plakat,"]}], "pomozimo-potrebne": [{"tokens": ["Jedni", "drugima", "pomažite", "u", "dobročinstvu", "i", "čestitosti,", "a", "ne", "sudjelujte", "u", "grijehu", "i", "neprijateljstvu."], "holes": [4, 6, 9, 13], "extras": ["pomažite", "drugima"]}, {"tokens": ["Allahov", "Poslanik,", "a.s.,", "je", "rekao", "da", "će", "post", "muslimana", "i", "muslimanke", "biti", "primljen", "tek", "onda", "kada", "izdvoje", "sadekatu-l-fitr", "ako", "su", "u", "mogućnosti."], "holes": [1, 7, 8, 10, 17, 21], "extras": ["primljen", "Allahov"]}, {"tokens": ["O", "čovječe,", "dijeli", "drugima,", "Ja", "ću", "tebi", "udijeliti!"], "holes": [2, 7], "extras": ["čovječe,", "drugima,"]}, {"tokens": ["Najbolja", "je", "sadaka", "gladnog", "nahraniti."], "holes": [3, 4], "extras": ["Najbolja", "sadaka"]}, {"tokens": ["Sadaka", "povećava", "imetak,", "pa", "dijelite", "sadaku", "da", "bi", "vam", "se", "Allah", "smilovao."], "holes": [1, 11], "extras": ["dijelite", "imetak,"]}, {"tokens": ["Sklanjaj", "sa", "puta", "ono", "što", "svijetu", "smeta,", "to", "će", "ti", "se", "ubrojiti", "u", "sadaku."], "holes": [0, 5, 11, 13], "extras": ["smeta,", "puta"]}, {"tokens": ["I", "lijepa", "riječ", "je", "sadaka.", "I", "nekome", "put", "pokazati", "je", "sadaka."], "holes": [2, 8], "extras": ["lijepa", "nekome"]}, {"tokens": ["O", "vjernici,", "udjeljujte", "od", "lijepih", "stvari", "koje", "stječete", "i", "od", "onoga", "što", "vam", "Mi", "iz", "zemlje", "dajemo,", "ne", "izdvajajte", "ono", "što", "ne", "vrijedi", "da", "biste", "to", "udijelili", "kada", "ni", "vi", "sami", "ne", "biste", "to", "primili,", "osim", "zatvorenih", "očiju.", "I", "znajte", "da", "Allah", "nije", "ni", "o", "kome", "ovisan", "i", "da", "je", "hvale", "dostojan."], "holes": [1, 2, 4, 7, 15, 18, 22, 26, 34, 36, 41, 46, 51], "extras": ["dajemo,", "stvari", "znajte", "biste"]}], "kuran-i-ljudska-prava": [{"tokens": ["Ako", "neko", "ubije", "nekoga", "koji", "nije", "ubio", "nikoga", "ili", "onoga", "koji", "na", "Zemlji", "nered", "ne", "čini", "kao", "da", "je", "sve", "ljude", "poubijao;", "a", "ako", "neko", "bude", "uzrok", "da", "se", "nečiji", "život", "sačuva", "kao", "da", "je", "svim", "ljudima", "život", "sačuvao."], "holes": [3, 7, 12, 15, 21, 26, 29, 31, 36, 38], "extras": ["ljude", "nered", "ubije"]}, {"tokens": ["Nema", "prednosti", "Arap", "nad", "nearapom", "niti", "nearap", "nad", "Arapom,", "niti", "bijeli", "nad", "crnim", "niti", "crni", "nad", "bijelim,", "osim", "po", "bogobojaznosti."], "holes": [1, 4, 10, 16, 19], "extras": ["Arapom,", "nearap"]}, {"tokens": ["U", "vjeri", "nema", "prisiljavanja..."], "holes": [1, 3], "extras": ["nema"]}, {"tokens": ["Vama", "vaša", "vjera,", "a", "meni", "moja!"], "holes": [2, 5], "extras": ["vaša"]}, {"tokens": ["Allah", "vam", "zapovijeda", "da", "odgovorne", "službe", "onima", "koji", "su", "ih", "dostojni", "povjeravate", "i", "kada", "ljudima", "sudite", "da", "pravično", "sudite.", "Uistinu", "je", "divan", "Allahov", "savjet!", "A", "Allah", "doista", "sve", "čuje", "i", "vidi."], "holes": [2, 4, 11, 14, 17, 19, 22, 26], "extras": ["dostojni", "savjet!"]}, {"tokens": ["A", "ako", "se", "u", "nečemu", "ne", "slažete,", "obratite", "se", "Allahu", "i", "Poslaniku,", "ako", "vjerujete", "u", "Allaha", "i", "u", "onaj", "svijet;", "to", "vam", "je", "bolje", "i", "za", "vas", "rješenje", "ljepše."], "holes": [4, 6, 7, 11, 13, 19, 27], "extras": ["Allaha", "Allahu"]}, {"tokens": ["O", "vjernici,", "neka", "se", "muškarci", "jedni", "drugima", "ne", "rugaju,...", "a", "ni", "žene", "drugim", "ženama...", "I", "ne", "kudite", "jedni", "druge", "i", "ne", "zovite", "jedni", "druge", "ružnim", "nadimcima!", "klonite", "se", "mnogih", "sumnjičenja...", "i", "ne", "uhodite", "jedni", "druge", "i", "ne", "ogovarajte", "jedni", "druge!"], "holes": [1, 4, 6, 12, 16, 21, 25, 29, 32, 37], "extras": ["klonite", "mnogih", "rugaju,..."]}, {"tokens": ["...a", "u", "imecima", "njihovim", "bio", "je", "udio", "i", "za", "onoga", "koji", "prosi", "i", "za", "onoga", "koji", "ne", "prosi."], "holes": [2, 6, 11, 17], "extras": []}, {"tokens": ["...i", "podajte", "na", "dan", "žetve", "i", "berbe", "ono", "na", "šta", "drugi", "pravo", "imaju,", "i", "ne", "rasipajte,", "jer", "On", "ne", "voli", "rasipnike."], "holes": [1, 4, 6, 10, 15, 20], "extras": ["imaju,", "pravo"]}, {"tokens": ["Ne", "ubijajte", "djecu", "svoju", "od", "straha", "od", "neimaštine,", "i", "njih", "i", "vas", "Mi", "hranimo,", "jer", "je", "ubijati", "njih", "doista", "veliki", "grijeh."], "holes": [1, 5, 7, 13, 16, 20], "extras": ["doista", "veliki"]}]}};
 let fillRuns={};
 const shownWord=w=>w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu,'');
 function fillSpec(){return FILL_SPECS[grade][current().id][fillState.quote]}
